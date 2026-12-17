@@ -85,7 +85,8 @@ def summary(rows: list[dict]) -> str:
             f"{split}: exact {count['exact']}/{len(part)} "
             f"({100 * count['exact'] / len(part):.0f}%, CI {100 * low:.0f}-{100 * high:.0f}), "
             f"same parent technique +{count['parent']}, only other techniques {count['other']}, "
-            f"no alert {count['none']}; by chance {100 * chance(part):.0f}%; {10000 * alerts / events:.1f} alerts per 10,000 events"
+            f"no alert {count['none']}; by chance {100 * chance(part):.0f}%; "
+            f"{10000 * alerts / events:.1f} alerts per 10,000 events"
         )
     return "\n".join(out)
 

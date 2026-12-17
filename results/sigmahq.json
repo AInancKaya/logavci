@@ -6,6 +6,12 @@
    "T1123"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1059",
+   "T1123",
+   "T1201"
+  ],
   "events": 6202,
   "undated": 0,
   "alerts": {
@@ -22,6 +28,11 @@
    "T1003.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.003",
+   "T1201",
+   "T1490"
+  ],
   "events": 11184,
   "undated": 0,
   "alerts": {
@@ -41,6 +52,12 @@
    "T1003.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1588.002",
+   "T1685"
+  ],
   "events": 118,
   "undated": 0,
   "alerts": {
@@ -60,6 +77,16 @@
    "T1003.004"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.002",
+   "T1003.004",
+   "T1003.005",
+   "T1021",
+   "T1021.002",
+   "T1569",
+   "T1569.002",
+   "T1588.002"
+  ],
   "events": 286,
   "undated": 0,
   "alerts": {
@@ -81,6 +108,13 @@
    "T1003.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.002",
+   "T1003.003",
+   "T1105",
+   "T1218",
+   "T1490"
+  ],
   "events": 915,
   "undated": 0,
   "alerts": {
@@ -98,6 +132,9 @@
    "T1003.006"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.006"
+  ],
   "events": 869,
   "undated": 0,
   "alerts": {
@@ -111,6 +148,11 @@
    "T1003.006"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.006",
+   "T1033",
+   "T1087.001"
+  ],
   "events": 8465,
   "undated": 0,
   "alerts": {
@@ -125,6 +167,13 @@
    "T1003"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1003.004",
+   "T1033",
+   "T1087.001",
+   "T1552.004",
+   "T1555"
+  ],
   "events": 7887,
   "undated": 0,
   "alerts": {
@@ -140,6 +189,11 @@
    "T1003.004"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1033",
+   "T1087.001",
+   "T1558"
+  ],
   "events": 13199,
   "undated": 0,
   "alerts": {
@@ -154,6 +208,11 @@
    "T1003.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1033",
+   "T1087.001"
+  ],
   "events": 6026,
   "undated": 0,
   "alerts": {
@@ -169,6 +228,11 @@
    "T1003.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1033",
+   "T1087.001"
+  ],
   "events": 6982,
   "undated": 0,
   "alerts": {
@@ -186,6 +250,11 @@
    "T1003.002"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1012",
+   "T1033",
+   "T1087.001"
+  ],
   "events": 12349,
   "undated": 0,
   "alerts": {
@@ -200,6 +269,13 @@
    "T1003.003"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1059.001",
+   "T1087.002",
+   "T1140",
+   "T1201",
+   "T1685"
+  ],
   "events": 13969,
   "undated": 0,
   "alerts": {
@@ -221,6 +297,15 @@
    "T1550.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1201",
+   "T1550",
+   "T1550.002"
+  ],
   "events": 10271,
   "undated": 0,
   "alerts": {
@@ -242,6 +327,11 @@
    "T1003.002"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1003.001",
+   "T1012",
+   "T1027.004"
+  ],
   "events": 1182,
   "undated": 0,
   "alerts": {
@@ -259,6 +349,11 @@
    "T1003.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.002",
+   "T1003.004",
+   "T1003.005"
+  ],
   "events": 738,
   "undated": 0,
   "alerts": {
@@ -272,6 +367,15 @@
    "T1003.003"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1550",
+   "T1550.002",
+   "T1550.003",
+   "T1558",
+   "T1558.003"
+  ],
   "events": 3590,
   "undated": 0,
   "alerts": {
@@ -292,6 +396,12 @@
    "T1003.003"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1003",
+   "T1550.003",
+   "T1558",
+   "T1558.003"
+  ],
   "events": 1179,
   "undated": 0,
   "alerts": {
@@ -307,6 +417,7 @@
    "T1056.002"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 163,
   "undated": 0,
   "alerts": {}
@@ -318,6 +429,11 @@
    "T1003.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1036",
+   "T1218.011"
+  ],
   "events": 184,
   "undated": 0,
   "alerts": {
@@ -338,6 +454,7 @@
    "T1055"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 120,
   "undated": 0,
   "alerts": {}
@@ -349,6 +466,12 @@
    "T1003.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1078",
+   "T1110",
+   "T1133"
+  ],
   "events": 5489,
   "undated": 0,
   "alerts": {
@@ -366,6 +489,11 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1006",
+   "T1685.001"
+  ],
   "events": 13645,
   "undated": 0,
   "alerts": {
@@ -383,6 +511,11 @@
    "T1197"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1036.003",
+   "T1105",
+   "T1197"
+  ],
   "events": 424,
   "undated": 0,
   "alerts": {
@@ -399,6 +532,7 @@
    "T1685.001"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 7491,
   "undated": 0,
   "alerts": {}
@@ -410,6 +544,14 @@
    "T1218.005"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1055.011",
+   "T1059.005",
+   "T1105",
+   "T1112",
+   "T1218",
+   "T1218.005"
+  ],
   "events": 1151,
   "undated": 0,
   "alerts": {
@@ -427,6 +569,15 @@
    "T1218.005"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1059",
+   "T1059.001",
+   "T1059.005",
+   "T1059.007",
+   "T1112",
+   "T1140",
+   "T1218.005"
+  ],
   "events": 1127,
   "undated": 0,
   "alerts": {
@@ -445,6 +596,9 @@
    "T1686"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1686.003"
+  ],
   "events": 2366,
   "undated": 0,
   "alerts": {
@@ -459,6 +613,13 @@
    "T1055"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1003.001",
+   "T1003.002",
+   "T1003.004",
+   "T1003.005",
+   "T1003.006"
+  ],
   "events": 282,
   "undated": 0,
   "alerts": {
@@ -472,6 +633,9 @@
    "T1685.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1059.001"
+  ],
   "events": 12704,
   "undated": 0,
   "alerts": {
@@ -485,6 +649,9 @@
    "T1685.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1059.001"
+  ],
   "events": 7511,
   "undated": 0,
   "alerts": {
@@ -498,6 +665,11 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1036",
+   "T1112",
+   "T1685.001"
+  ],
   "events": 16010,
   "undated": 0,
   "alerts": {
@@ -513,6 +685,10 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685.001"
+  ],
   "events": 5778,
   "undated": 0,
   "alerts": {
@@ -528,6 +704,11 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1566.001",
+   "T1685.001",
+   "T1685.005"
+  ],
   "events": 25208,
   "undated": 0,
   "alerts": {
@@ -544,6 +725,12 @@
    "T1218.004"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1059.001",
+   "T1218.010",
+   "T1218.011",
+   "T1564.003"
+  ],
   "events": 1730,
   "undated": 0,
   "alerts": {
@@ -559,6 +746,11 @@
    "T1218"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1055",
+   "T1055.011",
+   "T1218"
+  ],
   "events": 1326,
   "undated": 0,
   "alerts": {
@@ -574,6 +766,13 @@
    "T1055.001"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1021.003",
+   "T1055.003",
+   "T1059.001",
+   "T1087",
+   "T1201"
+  ],
   "events": 12200,
   "undated": 0,
   "alerts": {
@@ -595,6 +794,7 @@
    "T1112"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 2668,
   "undated": 0,
   "alerts": {}
@@ -606,6 +806,12 @@
    "T1218.010"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1218.010",
+   "T1559.001",
+   "T1685"
+  ],
   "events": 2390,
   "undated": 0,
   "alerts": {
@@ -630,6 +836,11 @@
    "T1112"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685",
+   "T1685.001"
+  ],
   "events": 1635,
   "undated": 0,
   "alerts": {
@@ -645,6 +856,18 @@
    "T1222.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1098",
+   "T1201",
+   "T1482"
+  ],
   "events": 9002,
   "undated": 0,
   "alerts": {
@@ -660,6 +883,13 @@
    "T1055.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1055",
+   "T1055.003",
+   "T1059.001",
+   "T1685"
+  ],
   "events": 5898,
   "undated": 0,
   "alerts": {
@@ -681,6 +911,7 @@
    "T1112"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 2710,
   "undated": 0,
   "alerts": {}
@@ -692,6 +923,14 @@
    "T1218.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1059",
+   "T1087.001",
+   "T1218.003",
+   "T1548.002",
+   "T1559.001"
+  ],
   "events": 1166,
   "undated": 0,
   "alerts": {
@@ -711,6 +950,13 @@
    "T1218.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1055.011",
+   "T1218.002",
+   "T1218.010",
+   "T1218.011",
+   "T1546"
+  ],
   "events": 1291,
   "undated": 0,
   "alerts": {
@@ -726,6 +972,17 @@
    "T1685.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482"
+  ],
   "events": 6563,
   "undated": 0,
   "alerts": {
@@ -745,6 +1002,21 @@
    "T1218.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1055.011",
+   "T1059.001",
+   "T1059.003",
+   "T1059.005",
+   "T1059.007",
+   "T1105",
+   "T1218",
+   "T1218.001",
+   "T1218.010",
+   "T1218.011",
+   "T1566",
+   "T1566.001"
+  ],
   "events": 1221,
   "undated": 0,
   "alerts": {
@@ -762,6 +1034,12 @@
    "T1055"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1055.001",
+   "T1055.003",
+   "T1055.011",
+   "T1218.013"
+  ],
   "events": 509,
   "undated": 0,
   "alerts": {
@@ -779,6 +1057,17 @@
    "T1685.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482"
+  ],
   "events": 10854,
   "undated": 0,
   "alerts": {
@@ -798,6 +1087,18 @@
    "T1685.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1021.003",
+   "T1036",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482"
+  ],
   "events": 24252,
   "undated": 0,
   "alerts": {
@@ -818,6 +1119,18 @@
    "T1218.005"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1055.011",
+   "T1059",
+   "T1059.001",
+   "T1059.005",
+   "T1059.007",
+   "T1112",
+   "T1204.002",
+   "T1218",
+   "T1218.005",
+   "T1547.001"
+  ],
   "events": 1553,
   "undated": 0,
   "alerts": {
@@ -839,6 +1152,10 @@
    "T1218"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1055.011",
+   "T1574"
+  ],
   "events": 1316,
   "undated": 0,
   "alerts": {
@@ -854,6 +1171,20 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1036",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1112",
+   "T1482",
+   "T1685.001"
+  ],
   "events": 8285,
   "undated": 0,
   "alerts": {
@@ -875,6 +1206,19 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1112",
+   "T1482",
+   "T1685.001"
+  ],
   "events": 6367,
   "undated": 0,
   "alerts": {
@@ -895,6 +1239,13 @@
    "T1055.002"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1003.001",
+   "T1036",
+   "T1055.003",
+   "T1055.011",
+   "T1587"
+  ],
   "events": 692,
   "undated": 0,
   "alerts": {
@@ -912,6 +1263,7 @@
    "T1685.001"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 8705,
   "undated": 0,
   "alerts": {}
@@ -923,6 +1275,7 @@
    "T1685.001"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 3872,
   "undated": 0,
   "alerts": {}
@@ -934,6 +1287,7 @@
    "T1685.001"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 12752,
   "undated": 0,
   "alerts": {}
@@ -945,6 +1299,10 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685.001"
+  ],
   "events": 4923,
   "undated": 0,
   "alerts": {
@@ -958,6 +1316,10 @@
    "T1685.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685.001"
+  ],
   "events": 6133,
   "undated": 0,
   "alerts": {
@@ -971,6 +1333,14 @@
    "T1220"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1055.011",
+   "T1057",
+   "T1059.005",
+   "T1059.007",
+   "T1220"
+  ],
   "events": 1364,
   "undated": 0,
   "alerts": {
@@ -987,6 +1357,9 @@
    "T1518"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1518"
+  ],
   "events": 68,
   "undated": 0,
   "alerts": {
@@ -1000,6 +1373,11 @@
    "T1012"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1083",
+   "T1087",
+   "T1526"
+  ],
   "events": 451,
   "undated": 0,
   "alerts": {
@@ -1013,6 +1391,9 @@
    "T1069.002"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1001.003"
+  ],
   "events": 619,
   "undated": 0,
   "alerts": {
@@ -1026,6 +1407,18 @@
    "T1069.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1010",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482",
+   "T1548"
+  ],
   "events": 4570,
   "undated": 0,
   "alerts": {
@@ -1041,6 +1434,17 @@
    "T1049"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1201",
+   "T1482"
+  ],
   "events": 5047,
   "undated": 0,
   "alerts": {
@@ -1056,6 +1460,10 @@
    "T1087.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1087.001"
+  ],
   "events": 1907,
   "undated": 0,
   "alerts": {
@@ -1069,6 +1477,10 @@
    "T1069.001"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1087.001",
+   "T1087.002"
+  ],
   "events": 884,
   "undated": 0,
   "alerts": {
@@ -1082,6 +1494,10 @@
    "T1069.002"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1087.001",
+   "T1087.002"
+  ],
   "events": 1749,
   "undated": 0,
   "alerts": {
@@ -1096,6 +1512,9 @@
    "T1087.002"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1201"
+  ],
   "events": 633,
   "undated": 0,
   "alerts": {
@@ -1109,6 +1528,15 @@
    "T1059"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1001.003",
+   "T1033",
+   "T1049",
+   "T1059",
+   "T1069.002",
+   "T1135",
+   "T1482"
+  ],
   "events": 267,
   "undated": 0,
   "alerts": {
@@ -1126,6 +1554,12 @@
    "T1059.005"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1685"
+  ],
   "events": 2067,
   "undated": 0,
   "alerts": {
@@ -1146,6 +1580,7 @@
    "T1059.001"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 110,
   "undated": 0,
   "alerts": {}
@@ -1157,6 +1592,9 @@
    "T1059"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1686.003"
+  ],
   "events": 2395,
   "undated": 0,
   "alerts": {
@@ -1170,6 +1608,9 @@
    "T1021.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.002"
+  ],
   "events": 506,
   "undated": 0,
   "alerts": {
@@ -1183,6 +1624,10 @@
    "T1021.003"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1203",
+   "T1547.001"
+  ],
   "events": 8121,
   "undated": 0,
   "alerts": {
@@ -1197,6 +1642,19 @@
    "T1021.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1021.003",
+   "T1036",
+   "T1055",
+   "T1055.011",
+   "T1070.003",
+   "T1112",
+   "T1201",
+   "T1490",
+   "T1491.001",
+   "T1574.001"
+  ],
   "events": 37814,
   "undated": 0,
   "alerts": {
@@ -1224,6 +1682,11 @@
    "T1021.003"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1059.001",
+   "T1201",
+   "T1203"
+  ],
   "events": 5504,
   "undated": 0,
   "alerts": {
@@ -1239,6 +1702,14 @@
    "T1021.006"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1010",
+   "T1021.003",
+   "T1021.006",
+   "T1059.001",
+   "T1685.001"
+  ],
   "events": 4284,
   "undated": 0,
   "alerts": {
@@ -1263,6 +1734,7 @@
    "T1021.002"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 629,
   "undated": 0,
   "alerts": {}
@@ -1274,6 +1746,7 @@
    "T1021.002"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 3390,
   "undated": 0,
   "alerts": {}
@@ -1285,6 +1758,7 @@
    "T1021.002"
   ],
   "verdict": "none",
+  "techniques": [],
   "events": 349,
   "undated": 0,
   "alerts": {}
@@ -1296,6 +1770,11 @@
    "T1021.002"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1087"
+  ],
   "events": 6046,
   "undated": 0,
   "alerts": {
@@ -1313,6 +1792,10 @@
    "T1021.002"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1003.001",
+   "T1059"
+  ],
   "events": 1264,
   "undated": 0,
   "alerts": {
@@ -1327,6 +1810,11 @@
    "T1047"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1059.001",
+   "T1564.003"
+  ],
   "events": 2343,
   "undated": 0,
   "alerts": {
@@ -1341,6 +1829,10 @@
    "T1047"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1546.003"
+  ],
   "events": 3719,
   "undated": 0,
   "alerts": {
@@ -1358,6 +1850,21 @@
    "T1047"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1021.002",
+   "T1021.003",
+   "T1047",
+   "T1055",
+   "T1055.003",
+   "T1055.011",
+   "T1059",
+   "T1059.001",
+   "T1087",
+   "T1201",
+   "T1220",
+   "T1574.001"
+  ],
   "events": 8947,
   "undated": 0,
   "alerts": {
@@ -1389,6 +1896,16 @@
    "T1021.003"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1033",
+   "T1059",
+   "T1059.001",
+   "T1087.001",
+   "T1112",
+   "T1491.001",
+   "T1564.003",
+   "T1685"
+  ],
   "events": 32706,
   "undated": 0,
   "alerts": {
@@ -1412,6 +1929,16 @@
    "T1047"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1021.003",
+   "T1027.004",
+   "T1033",
+   "T1047",
+   "T1059.001",
+   "T1087.001",
+   "T1685"
+  ],
   "events": 4559,
   "undated": 0,
   "alerts": {
@@ -1439,6 +1966,27 @@
    "T1021"
   ],
   "verdict": "parent",
+  "techniques": [
+   "T1003",
+   "T1010",
+   "T1021.002",
+   "T1027",
+   "T1033",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1134",
+   "T1482",
+   "T1543.003",
+   "T1548",
+   "T1564.003",
+   "T1569.002",
+   "T1685"
+  ],
   "events": 4348,
   "undated": 0,
   "alerts": {
@@ -1468,6 +2016,15 @@
    "T1021.006"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1021.006",
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1190",
+   "T1685"
+  ],
   "events": 2744,
   "undated": 0,
   "alerts": {
@@ -1492,6 +2049,14 @@
    "T1574.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1036",
+   "T1059.001",
+   "T1201",
+   "T1489",
+   "T1574.001"
+  ],
   "events": 6349,
   "undated": 0,
   "alerts": {
@@ -1515,6 +2080,22 @@
    "T1021.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1021.002",
+   "T1027",
+   "T1033",
+   "T1059",
+   "T1059.001",
+   "T1087.001",
+   "T1134",
+   "T1543.003",
+   "T1548",
+   "T1564.003",
+   "T1569.002",
+   "T1685"
+  ],
   "events": 7504,
   "undated": 0,
   "alerts": {
@@ -1544,6 +2125,14 @@
    "T1047"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1047",
+   "T1059.001",
+   "T1087.001",
+   "T1201",
+   "T1685"
+  ],
   "events": 6383,
   "undated": 0,
   "alerts": {
@@ -1567,6 +2156,11 @@
    "T1047"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1098",
+   "T1136.001"
+  ],
   "events": 12278,
   "undated": 0,
   "alerts": {
@@ -1586,6 +2180,14 @@
    "T1210"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1003.001",
+   "T1003.002",
+   "T1003.004",
+   "T1003.005",
+   "T1003.006",
+   "T1059.003"
+  ],
   "events": 790,
   "undated": 0,
   "alerts": {
@@ -1603,6 +2205,18 @@
    "T1021.006"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1001.003",
+   "T1021.003",
+   "T1021.006",
+   "T1059.001",
+   "T1112",
+   "T1190",
+   "T1201",
+   "T1482",
+   "T1558.003",
+   "T1587"
+  ],
   "events": 25993,
   "undated": 0,
   "alerts": {
@@ -1632,6 +2246,12 @@
    "T1053.005"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1027",
+   "T1053.005",
+   "T1134"
+  ],
   "events": 1041,
   "undated": 0,
   "alerts": {
@@ -1649,6 +2269,11 @@
    "T1053.005"
   ],
   "verdict": "other",
+  "techniques": [
+   "T1003",
+   "T1027",
+   "T1134"
+  ],
   "events": 2657,
   "undated": 0,
   "alerts": {
@@ -1662,6 +2287,10 @@
    "T1037.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1037.001",
+   "T1547.001"
+  ],
   "events": 122,
   "undated": 0,
   "alerts": {
@@ -1678,6 +2307,9 @@
    "T1547.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1547.001"
+  ],
   "events": 657,
   "undated": 0,
   "alerts": {
@@ -1692,6 +2324,21 @@
    "T1547.001"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1006",
+   "T1021.003",
+   "T1040",
+   "T1059.001",
+   "T1078",
+   "T1087",
+   "T1110",
+   "T1133",
+   "T1201",
+   "T1546.003",
+   "T1547.001",
+   "T1685"
+  ],
   "events": 40569,
   "undated": 0,
   "alerts": {
@@ -1721,6 +2368,24 @@
    "T1053.005"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1006",
+   "T1027",
+   "T1040",
+   "T1053.005",
+   "T1059.001",
+   "T1059.005",
+   "T1078",
+   "T1110",
+   "T1133",
+   "T1140",
+   "T1201",
+   "T1218",
+   "T1546.003",
+   "T1547.001",
+   "T1685"
+  ],
   "events": 59399,
   "undated": 0,
   "alerts": {
@@ -1753,6 +2418,14 @@
    "T1053.005"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1027",
+   "T1053.005",
+   "T1059.001",
+   "T1059.005",
+   "T1140",
+   "T1218"
+  ],
   "events": 1297,
   "undated": 0,
   "alerts": {
@@ -1769,6 +2442,30 @@
    "T1546.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1006",
+   "T1021.003",
+   "T1027",
+   "T1033",
+   "T1040",
+   "T1047",
+   "T1059",
+   "T1059.001",
+   "T1059.005",
+   "T1078",
+   "T1087.001",
+   "T1110",
+   "T1112",
+   "T1133",
+   "T1134",
+   "T1201",
+   "T1491.001",
+   "T1546.003",
+   "T1685",
+   "T1685.001"
+  ],
   "events": 79896,
   "undated": 0,
   "alerts": {
@@ -1812,6 +2509,17 @@
    "T1505.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1027",
+   "T1033",
+   "T1046",
+   "T1059",
+   "T1087.001",
+   "T1134",
+   "T1190",
+   "T1505.003"
+  ],
   "events": 10487,
   "undated": 0,
   "alerts": {
@@ -1830,6 +2538,13 @@
    "T1543.003"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1543.003",
+   "T1548",
+   "T1569.002",
+   "T1574.011"
+  ],
   "events": 437,
   "undated": 0,
   "alerts": {
@@ -1848,6 +2563,15 @@
    "T1548.002"
   ],
   "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1112",
+   "T1546.001",
+   "T1548.002",
+   "T1685"
+  ],
   "events": 4139,
   "undated": 0,
   "alerts": {

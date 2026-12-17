@@ -1,0 +1,2677 @@
+[
+ {
+  "name": "msf_record_mic.zip",
+  "split": "dev",
+  "labels": [
+   "T1123"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1059",
+   "T1123",
+   "T1201"
+  ],
+  "events": 6202,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 11,
+   "Processes Accessing the Microphone and Webcam": 6,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1
+  }
+ },
+ {
+  "name": "cmd_dumping_ntds_dit_file_ntdsutil.zip",
+  "split": "test",
+  "labels": [
+   "T1003.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.003",
+   "T1201",
+   "T1490"
+  ],
+  "events": 11184,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 186,
+   "Sysmon Blocked File Shredding": 54,
+   "Suspicious Usage Of Active Directory Diagnostic Tool (ntdsutil.exe)": 1,
+   "Invocation of Active Directory Diagnostic Tool (ntdsutil.exe)": 1,
+   "Suspicious Process Patterns NTDS.DIT Exfil": 1,
+   "Suspicious Volume Shadow Copy VSS_PS.dll Load": 3,
+   "NTDS.DIT Created": 1
+  }
+ },
+ {
+  "name": "cmd_lsass_memory_dumpert_syscalls.zip",
+  "split": "dev",
+  "labels": [
+   "T1003.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1588.002",
+   "T1685"
+  ],
+  "events": 118,
+  "undated": 0,
+  "alerts": {
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "HackTool - Dumpert Process Dumper Execution": 1,
+   "Hacktool Execution - Imphash": 1,
+   "LSASS Memory Access by Tool With Dump Keyword In Name": 2,
+   "Potential Credential Dumping Activity Via LSASS": 2,
+   "Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs": 1,
+   "HackTool - Dumpert Process Dumper Default File": 1
+  }
+ },
+ {
+  "name": "cmd_psexec_lsa_secrets_dump.zip",
+  "split": "dev",
+  "labels": [
+   "T1003.004"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.002",
+   "T1003.004",
+   "T1003.005",
+   "T1021",
+   "T1021.002",
+   "T1569",
+   "T1569.002",
+   "T1588.002"
+  ],
+  "events": 286,
+  "undated": 0,
+  "alerts": {
+   "First Time Seen Remote Named Pipe": 1,
+   "Potential Execution of Sysinternals Tools": 1,
+   "Psexec Execution": 1,
+   "PUA - Sysinternal Tool Execution - Registry": 1,
+   "PUA - Sysinternals Tools Execution - Registry": 1,
+   "PsExec Service File Creation": 1,
+   "PsExec Service Execution": 1,
+   "Dumping of Sensitive Hives Via Reg.EXE": 1,
+   "PsExec Service Child Process Execution as LOCAL SYSTEM": 1
+  }
+ },
+ {
+  "name": "cmd_sam_copy_esentutl.zip",
+  "split": "test",
+  "labels": [
+   "T1003.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.002",
+   "T1003.003",
+   "T1105",
+   "T1218",
+   "T1490"
+  ],
+  "events": 915,
+  "undated": 0,
+  "alerts": {
+   "Copying Sensitive Files with Credential Data": 1,
+   "Suspicious Volume Shadow Copy VSS_PS.dll Load": 1,
+   "Esentutl Volume Shadow Copy Service Keys": 37,
+   "Potential SAM Database Dump": 1,
+   "Legitimate Application Writing Files In Uncommon Location": 1
+  }
+ },
+ {
+  "name": "covenant_dcsync_dcerpc_drsuapi_DsGetNCChanges.zip",
+  "split": "test",
+  "labels": [
+   "T1003.006"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.006"
+  ],
+  "events": 869,
+  "undated": 0,
+  "alerts": {
+   "Active Directory Replication from Non Machine Account - DcSync Indicator": 3
+  }
+ },
+ {
+  "name": "empire_dcsync_dcerpc_drsuapi_DsGetNCChanges.zip",
+  "split": "test",
+  "labels": [
+   "T1003.006"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.006",
+   "T1033",
+   "T1087.001"
+  ],
+  "events": 8465,
+  "undated": 0,
+  "alerts": {
+   "Active Directory Replication from Non Machine Account - DcSync Indicator": 3,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_mimikatz_backupkeys_dcerpc_smb_lsarpc.zip",
+  "split": "test",
+  "labels": [
+   "T1003"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1003.004",
+   "T1033",
+   "T1087.001",
+   "T1552.004",
+   "T1555"
+  ],
+  "events": 7887,
+  "undated": 0,
+  "alerts": {
+   "DPAPI Domain Backup Key Extraction": 4,
+   "Local Accounts Discovery": 1,
+   "DPAPI Backup Keys And Certificate Export Activity IOC": 3
+  }
+ },
+ {
+  "name": "empire_mimikatz_extract_keys.zip",
+  "split": "dev",
+  "labels": [
+   "T1003.004"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1033",
+   "T1087.001",
+   "T1558"
+  ],
+  "events": 13199,
+  "undated": 0,
+  "alerts": {
+   "Local Accounts Discovery": 1,
+   "HackTool - Mimikatz Kirbi File Creation": 1
+  }
+ },
+ {
+  "name": "empire_mimikatz_logonpasswords.zip",
+  "split": "test",
+  "labels": [
+   "T1003.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1033",
+   "T1087.001"
+  ],
+  "events": 6026,
+  "undated": 0,
+  "alerts": {
+   "LSASS Access From Non System Account": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_mimikatz_lsadump_patch.zip",
+  "split": "test",
+  "labels": [
+   "T1003.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1033",
+   "T1087.001"
+  ],
+  "events": 6982,
+  "undated": 0,
+  "alerts": {
+   "LSASS Access From Non System Account": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Password Dumper Activity on LSASS": 1,
+   "Local Accounts Discovery": 1,
+   "Potential Credential Dumping Activity Via LSASS": 1
+  }
+ },
+ {
+  "name": "empire_mimikatz_sam_access.zip",
+  "split": "test",
+  "labels": [
+   "T1003.002"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1012",
+   "T1033",
+   "T1087.001"
+  ],
+  "events": 12349,
+  "undated": 0,
+  "alerts": {
+   "SysKey Registry Keys Access": 8,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_ninjacopy_dumping_ntds_dit_file.zip",
+  "split": "test",
+  "labels": [
+   "T1003.003"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1059.001",
+   "T1087.002",
+   "T1140",
+   "T1201",
+   "T1685"
+  ],
+  "events": 13969,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 14,
+   "AD Privileged Users or Groups Reconnaissance": 2,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Sysmon Blocked File Shredding": 24,
+   "HackTool - Empire PowerShell Launch Parameters": 1,
+   "PowerShell Base64 Encoded FromBase64String Cmdlet": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1
+  }
+ },
+ {
+  "name": "empire_over_pth_patch_lsass.zip",
+  "split": "dev",
+  "labels": [
+   "T1550.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1201",
+   "T1550",
+   "T1550.002"
+  ],
+  "events": 10271,
+  "undated": 0,
+  "alerts": {
+   "Successful Overpass the Hash Attempt": 1,
+   "Pass the Hash Activity 2": 1,
+   "Outgoing Logon with New Credentials": 1,
+   "LSASS Access From Non System Account": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 3,
+   "Alternate PowerShell Hosts - PowerShell Module": 163,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "Local Accounts Discovery": 1,
+   "Potential Credential Dumping Activity Via LSASS": 1
+  }
+ },
+ {
+  "name": "empire_powerdump_sam_access.zip",
+  "split": "dev",
+  "labels": [
+   "T1003.002"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1003.001",
+   "T1012",
+   "T1027.004"
+  ],
+  "events": 1182,
+  "undated": 0,
+  "alerts": {
+   "LSASS Access From Non System Account": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 1,
+   "SysKey Registry Keys Access": 8,
+   "Dynamic CSharp Compile Artefact": 3,
+   "Dynamic .NET Compilation Via Csc.EXE": 3
+  }
+ },
+ {
+  "name": "empire_shell_reg_dump_sam.zip",
+  "split": "dev",
+  "labels": [
+   "T1003.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.002",
+   "T1003.004",
+   "T1003.005"
+  ],
+  "events": 738,
+  "undated": 0,
+  "alerts": {
+   "Dumping of Sensitive Hives Via Reg.EXE": 1
+  }
+ },
+ {
+  "name": "empire_shell_rubeus_asktgt_createnetonly.zip",
+  "split": "test",
+  "labels": [
+   "T1003.003"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1550",
+   "T1550.002",
+   "T1550.003",
+   "T1558",
+   "T1558.003"
+  ],
+  "events": 3590,
+  "undated": 0,
+  "alerts": {
+   "Successful Overpass the Hash Attempt": 1,
+   "Pass the Hash Activity 2": 1,
+   "Outgoing Logon with New Credentials": 1,
+   "Uncommon Outbound Kerberos Connection - Security": 1,
+   "Register new Logon Process by Rubeus": 1,
+   "Uncommon Outbound Kerberos Connection": 1,
+   "HackTool - Rubeus Execution": 1,
+   "HackTool - Generic Process Access": 1
+  }
+ },
+ {
+  "name": "empire_shell_rubeus_asktgt_ptt.zip",
+  "split": "test",
+  "labels": [
+   "T1003.003"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1003",
+   "T1550.003",
+   "T1558",
+   "T1558.003"
+  ],
+  "events": 1179,
+  "undated": 0,
+  "alerts": {
+   "Uncommon Outbound Kerberos Connection - Security": 1,
+   "HackTool - Rubeus Execution": 1,
+   "Uncommon Outbound Kerberos Connection": 1
+  }
+ },
+ {
+  "name": "psh_input_capture_promptforcreds.zip",
+  "split": "dev",
+  "labels": [
+   "T1056.002"
+  ],
+  "verdict": "none",
+  "techniques": [],
+  "events": 163,
+  "undated": 0,
+  "alerts": {}
+ },
+ {
+  "name": "psh_lsass_memory_dump_comsvcs.zip",
+  "split": "test",
+  "labels": [
+   "T1003.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1036",
+   "T1218.011"
+  ],
+  "events": 184,
+  "undated": 0,
+  "alerts": {
+   "LSASS Access From Non System Account": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 3,
+   "Process Memory Dump Via Comsvcs.DLL": 1,
+   "Potentially Suspicious Rundll32 Activity": 1,
+   "LSASS Dump Keyword In CommandLine": 1,
+   "LSASS Process Memory Dump Files": 1,
+   "Lsass Memory Dump via Comsvcs DLL": 2,
+   "Potential Credential Dumping Activity Via LSASS": 1
+  }
+ },
+ {
+  "name": "psh_windows_vault_web_credentials.zip",
+  "split": "dev",
+  "labels": [
+   "T1055"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1555.004"
+  ],
+  "events": 120,
+  "undated": 0,
+  "alerts": {
+   "Saved Web Passwords Read From the Vault": 1
+  }
+ },
+ {
+  "name": "rdp_interactive_taskmanager_lsass_dump.zip",
+  "split": "test",
+  "labels": [
+   "T1003.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1078",
+   "T1110",
+   "T1133"
+  ],
+  "events": 5489,
+  "undated": 0,
+  "alerts": {
+   "External Remote SMB Logon from Public IP": 1,
+   "LSASS Access From Non System Account": 1,
+   "Potential Credential Dumping Activity Via LSASS": 2,
+   "LSASS Process Memory Dump Files": 1,
+   "LSASS Process Memory Dump Creation Via Taskmgr.EXE": 1
+  }
+ },
+ {
+  "name": "auditpol_system_user_auditpolicy_modification.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1006",
+   "T1685.001"
+  ],
+  "events": 13645,
+  "undated": 0,
+  "alerts": {
+   "Potentially Suspicious AccessMask Requested From LSASS": 4,
+   "Important Windows Event Auditing Disabled": 18,
+   "Windows Event Auditing Disabled": 45,
+   "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools": 16,
+   "Audit Policy Tampering Via Auditpol": 6
+  }
+ },
+ {
+  "name": "cmd_bitsadmin_download_psh_script.zip",
+  "split": "dev",
+  "labels": [
+   "T1197"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1036.003",
+   "T1105",
+   "T1197"
+  ],
+  "events": 424,
+  "undated": 0,
+  "alerts": {
+   "File Download Via Bitsadmin": 1,
+   "Suspicious Download From File-Sharing Website Via Bitsadmin": 1,
+   "File With Suspicious Extension Downloaded Via Bitsadmin": 1,
+   "File Download Via Bitsadmin To A Suspicious Target Folder": 1
+  }
+ },
+ {
+  "name": "cmd_disable_eventlog_service_startuptype_modification_via_registry.zip",
+  "split": "test",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1685.001"
+  ],
+  "events": 7491,
+  "undated": 0,
+  "alerts": {
+   "Event Log Service Will Not Start Automatically": 1
+  }
+ },
+ {
+  "name": "cmd_mshta_javascript_getobject_sct.zip",
+  "split": "dev",
+  "labels": [
+   "T1218.005"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1055.011",
+   "T1059.005",
+   "T1105",
+   "T1112",
+   "T1218",
+   "T1218.005"
+  ],
+  "events": 1151,
+  "undated": 0,
+  "alerts": {
+   "Remotely Hosted HTA File Executed Via Mshta.EXE": 1,
+   "Suspicious JavaScript Execution Via Mshta.EXE": 1,
+   "Registry Tampering by Potentially Suspicious Processes": 11,
+   "Legitimate Application Writing Files In Uncommon Location": 1,
+   "Uncommon Process Access Rights For Target Image": 2
+  }
+ },
+ {
+  "name": "cmd_mshta_vbscript_execute_psh.zip",
+  "split": "dev",
+  "labels": [
+   "T1218.005"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1059",
+   "T1059.001",
+   "T1059.005",
+   "T1059.007",
+   "T1112",
+   "T1140",
+   "T1218.005"
+  ],
+  "events": 1127,
+  "undated": 0,
+  "alerts": {
+   "Wscript Shell Run In CommandLine": 1,
+   "MSHTA Execution with Suspicious File Extensions": 1,
+   "Registry Tampering by Potentially Suspicious Processes": 8,
+   "Suspicious MSHTA Child Process": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Suspicious PowerShell Parent Process": 1
+  }
+ },
+ {
+  "name": "cmd_netsh_fw_mod_open_ports.zip",
+  "split": "test",
+  "labels": [
+   "T1686"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1686.003"
+  ],
+  "events": 2366,
+  "undated": 0,
+  "alerts": {
+   "New Firewall Rule Added Via Netsh.EXE": 1,
+   "Firewall Rule Deleted Via Netsh.EXE": 1
+  }
+ },
+ {
+  "name": "cmd_process_herpaderping_snippingtool.zip",
+  "split": "dev",
+  "labels": [
+   "T1055"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1003.001",
+   "T1003.002",
+   "T1003.004",
+   "T1003.005",
+   "T1003.006"
+  ],
+  "events": 282,
+  "undated": 0,
+  "alerts": {
+   "HackTool - Mimikatz Execution": 1
+  }
+ },
+ {
+  "name": "cmd_psh_stop_netprofm_eventlog_after_reboot.zip",
+  "split": "test",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1059.001"
+  ],
+  "events": 12704,
+  "undated": 0,
+  "alerts": {
+   "Non Interactive PowerShell Process Spawned": 1
+  }
+ },
+ {
+  "name": "cmd_psh_stop_netprofm_eventlog_before_reboot.zip",
+  "split": "test",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1685.001"
+  ],
+  "events": 7511,
+  "undated": 0,
+  "alerts": {
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Service Depending on the Event Log Disabled": 1
+  }
+ },
+ {
+  "name": "cmd_stop_event_logging_controlset001_minint_key.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1036",
+   "T1112",
+   "T1685.001"
+  ],
+  "events": 16010,
+  "undated": 0,
+  "alerts": {
+   "Windows Binaries Write Suspicious Extensions": 1,
+   "Disable Security Events Logging Adding Reg Key MiniNt": 1,
+   "Security Event Logging Disabled via MiniNt Registry Key - Registry Set": 1
+  }
+ },
+ {
+  "name": "cmd_stop_event_logging_controlset_minint_key.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685.001"
+  ],
+  "events": 5778,
+  "undated": 0,
+  "alerts": {
+   "Security Event Logging Disabled via MiniNt Registry Key - Process": 1,
+   "Disable Security Events Logging Adding Reg Key MiniNt": 1,
+   "Security Event Logging Disabled via MiniNt Registry Key - Registry Set": 1
+  }
+ },
+ {
+  "name": "cmd_wevtutil_modify_security_eventlog_path.zip",
+  "split": "test",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1566.001",
+   "T1685.001",
+   "T1685.005"
+  ],
+  "events": 25208,
+  "undated": 0,
+  "alerts": {
+   "ISO Image Mounted": 2,
+   "Suspicious Eventlog Clearing or Configuration Change Activity": 1,
+   "Potential EventLog File Location Tampering": 1,
+   "EVTX Created In Uncommon Location": 1
+  }
+ },
+ {
+  "name": "covenant_installutil.zip",
+  "split": "dev",
+  "labels": [
+   "T1218.004"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1218.004",
+   "T1218.010",
+   "T1218.011",
+   "T1564.003"
+  ],
+  "events": 1730,
+  "undated": 0,
+  "alerts": {
+   "HackTool - Covenant PowerShell Launcher": 2,
+   "Suspicious Execution of InstallUtil Without Log": 1,
+   "Unsigned DLL Loaded by Windows Utility": 6,
+   "InstallUtil Opened a Network Connection": 1
+  }
+ },
+ {
+  "name": "covenant_lolbin_wuauclt_createremotethread.zip",
+  "split": "test",
+  "labels": [
+   "T1218"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1055",
+   "T1055.011",
+   "T1218"
+  ],
+  "events": 1326,
+  "undated": 0,
+  "alerts": {
+   "Proxy Execution Via Wuauclt.EXE": 1,
+   "Uncommon Process Access Rights For Target Image": 3,
+   "Network Connection Initiated Via Notepad.EXE": 1
+  }
+ },
+ {
+  "name": "empire_dllinjection_LoadLibrary_CreateRemoteThread.zip",
+  "split": "test",
+  "labels": [
+   "T1055.001"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1021.003",
+   "T1055.003",
+   "T1059.001",
+   "T1087",
+   "T1201"
+  ],
+  "events": 12200,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 11,
+   "Alternate PowerShell Hosts - PowerShell Module": 415,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "Remote Thread Creation In Uncommon Target Image": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 2,
+   "PSScriptPolicyTest Creation By Uncommon Process": 4,
+   "Suspicious WSMAN Provider Image Loads": 2,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Uncommon Connection to Active Directory Web Services": 5
+  }
+ },
+ {
+  "name": "empire_enable_rdp.tar.gz",
+  "split": "dev",
+  "labels": [
+   "T1112"
+  ],
+  "verdict": "none",
+  "techniques": [],
+  "events": 2668,
+  "undated": 0,
+  "alerts": {}
+ },
+ {
+  "name": "empire_launcher_sct_regsvr32.zip",
+  "split": "test",
+  "labels": [
+   "T1218.010"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1218.010",
+   "T1559.001",
+   "T1685"
+  ],
+  "events": 2390,
+  "undated": 0,
+  "alerts": {
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Potentially Suspicious Regsvr32 HTTP IP Pattern": 1,
+   "Potentially Suspicious Regsvr32 HTTP/FTP Pattern": 1,
+   "Scripting/CommandLine Process Spawned Regsvr32": 1,
+   "Network Connection Initiated By Regsvr32.EXE": 1,
+   "HackTool - Empire PowerShell Launch Parameters": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Suspicious PowerShell Parent Process": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Potentially Suspicious Child Process Of Regsvr32": 1
+  }
+ },
+ {
+  "name": "empire_monologue_netntlm_downgrade.zip",
+  "split": "dev",
+  "labels": [
+   "T1112"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685",
+   "T1685.001"
+  ],
+  "events": 1635,
+  "undated": 0,
+  "alerts": {
+   "NetNTLM Downgrade Attack": 6,
+   "Suspicious Svchost Process Access": 74,
+   "NetNTLM Downgrade Attack - Registry": 3
+  }
+ },
+ {
+  "name": "empire_powerview_ldap_ntsecuritydescriptor.zip",
+  "split": "dev",
+  "labels": [
+   "T1222.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1098",
+   "T1201",
+   "T1222.001",
+   "T1482"
+  ],
+  "events": 9002,
+  "undated": 0,
+  "alerts": {
+   "Malicious PowerShell Commandlets - PoshModule": 12,
+   "Password Policy Enumerated": 2,
+   "Permissions of the Domain Root Changed": 6,
+   "Powerview Add-DomainObjectAcl DCSync AD Extend Right": 6
+  }
+ },
+ {
+  "name": "empire_psinject_PEinjection.zip",
+  "split": "dev",
+  "labels": [
+   "T1055.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1055",
+   "T1055.003",
+   "T1059.001",
+   "T1685"
+  ],
+  "events": 5898,
+  "undated": 0,
+  "alerts": {
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Alternate PowerShell Hosts - PowerShell Module": 81,
+   "Remote Thread Creation In Uncommon Target Image": 88,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Network Connection Initiated Via Notepad.EXE": 16
+  }
+ },
+ {
+  "name": "empire_wdigest_downgrade.tar.gz",
+  "split": "test",
+  "labels": [
+   "T1112"
+  ],
+  "verdict": "none",
+  "techniques": [],
+  "events": 2710,
+  "undated": 0,
+  "alerts": {}
+ },
+ {
+  "name": "psh_cmstp_execution_bypassuac.zip",
+  "split": "test",
+  "labels": [
+   "T1218.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1059",
+   "T1087.001",
+   "T1218.003",
+   "T1548.002",
+   "T1559.001"
+  ],
+  "events": 1166,
+  "undated": 0,
+  "alerts": {
+   "Bypass UAC via CMSTP": 1,
+   "CMSTP App Paths Registry Key Modification": 1,
+   "Unusual Parent Process For Cmd.EXE": 1,
+   "CMSTP UAC Bypass via COM Object Access": 1,
+   "UAC Bypass via ICMLuaUtil": 1,
+   "CMSTP Execution Process Access": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "psh_control_panel_execution.zip",
+  "split": "test",
+  "labels": [
+   "T1218.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1055.011",
+   "T1218.002",
+   "T1218.010",
+   "T1218.011",
+   "T1546"
+  ],
+  "events": 1291,
+  "undated": 0,
+  "alerts": {
+   "Control Panel Items": 1,
+   "Unsigned DLL Loaded by Windows Utility": 1,
+   "Uncommon Process Access Rights For Target Image": 2
+  }
+ },
+ {
+  "name": "psh_disable_eventlog_service_startuptype_modification.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482",
+   "T1685.001"
+  ],
+  "events": 6563,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 15,
+   "Malicious PowerShell Commandlets - ScriptBlock": 3,
+   "Malicious PowerShell Commandlets - PoshModule": 3,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Event Log Service Will Not Start Automatically": 1
+  }
+ },
+ {
+  "name": "psh_hh_local_html_payload.zip",
+  "split": "dev",
+  "labels": [
+   "T1218.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1055.011",
+   "T1059.001",
+   "T1059.003",
+   "T1059.005",
+   "T1059.007",
+   "T1105",
+   "T1218",
+   "T1218.001",
+   "T1218.010",
+   "T1218.011",
+   "T1566",
+   "T1566.001"
+  ],
+  "events": 1221,
+  "undated": 0,
+  "alerts": {
+   "Potential Binary Or Script Dropper Via PowerShell": 1,
+   "HH.EXE Execution": 1,
+   "Legitimate Application Writing Files In Uncommon Location": 2,
+   "HTML Help HH.EXE Suspicious Child Process": 1,
+   "Uncommon Process Access Rights For Target Image": 2
+  }
+ },
+ {
+  "name": "psh_mavinject_dll_notepad.zip",
+  "split": "test",
+  "labels": [
+   "T1055"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1055.001",
+   "T1055.003",
+   "T1055.011",
+   "T1218.013"
+  ],
+  "events": 509,
+  "undated": 0,
+  "alerts": {
+   "Potential Binary Or Script Dropper Via PowerShell": 1,
+   "Uncommon Process Access Rights For Target Image": 2,
+   "Mavinject Inject DLL Into Running Process": 1,
+   "Renamed Mavinject.EXE Execution": 1,
+   "Remote Thread Creation In Uncommon Target Image": 1
+  }
+ },
+ {
+  "name": "psh_metasploit_stop_netprofm_eventlog_after_reboot.zip",
+  "split": "test",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482"
+  ],
+  "events": 10854,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 18,
+   "Malicious PowerShell Commandlets - ScriptBlock": 3,
+   "Malicious PowerShell Commandlets - PoshModule": 3,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1
+  }
+ },
+ {
+  "name": "psh_metasploit_stop_netprofm_eventlog_before_reboot.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1036",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482",
+   "T1685.001"
+  ],
+  "events": 24252,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 15,
+   "Malicious PowerShell Commandlets - ScriptBlock": 3,
+   "Malicious PowerShell Commandlets - PoshModule": 3,
+   "Windows Binaries Write Suspicious Extensions": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Service Depending on the Event Log Disabled": 1
+  }
+ },
+ {
+  "name": "psh_mshta_html_application_execution.zip",
+  "split": "dev",
+  "labels": [
+   "T1218.005"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1055.011",
+   "T1059",
+   "T1059.001",
+   "T1059.005",
+   "T1059.007",
+   "T1112",
+   "T1204.002",
+   "T1218",
+   "T1218.005",
+   "T1547.001"
+  ],
+  "events": 1553,
+  "undated": 0,
+  "alerts": {
+   "Potential Binary Or Script Dropper Via PowerShell": 1,
+   "Startup Folder File Write": 1,
+   "Suspicious Startup Folder Persistence": 1,
+   "Script Interpreter Execution From Suspicious Folder": 1,
+   "Windows Shell/Scripting Processes Spawning Suspicious Programs": 1,
+   "Potential Dropper Script Execution Via WScript/CScript/MSHTA": 1,
+   "Registry Tampering by Potentially Suspicious Processes": 8,
+   "Suspicious MSHTA Child Process": 1,
+   "Uncommon Process Access Rights For Target Image": 2
+  }
+ },
+ {
+  "name": "psh_register_cimprovider_execute_dll.zip",
+  "split": "test",
+  "labels": [
+   "T1218"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1055.011",
+   "T1574"
+  ],
+  "events": 1316,
+  "undated": 0,
+  "alerts": {
+   "Potential Binary Or Script Dropper Via PowerShell": 1,
+   "DLL Execution Via Register-cimprovider.exe": 1,
+   "Uncommon Process Access Rights For Target Image": 4
+  }
+ },
+ {
+  "name": "psh_stop_event_logging_controlset001_minint_key.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1036",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1112",
+   "T1482",
+   "T1685.001"
+  ],
+  "events": 8285,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 16,
+   "Malicious PowerShell Commandlets - ScriptBlock": 3,
+   "Malicious PowerShell Commandlets - PoshModule": 3,
+   "Windows Binaries Write Suspicious Extensions": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Disable Security Events Logging Adding Reg Key MiniNt": 1
+  }
+ },
+ {
+  "name": "psh_stop_event_logging_controlset_minint_key.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1112",
+   "T1482",
+   "T1685.001"
+  ],
+  "events": 6367,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 16,
+   "Malicious PowerShell Commandlets - ScriptBlock": 3,
+   "Malicious PowerShell Commandlets - PoshModule": 3,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Disable Security Events Logging Adding Reg Key MiniNt": 1
+  }
+ },
+ {
+  "name": "purplesharp_pe_injection_createremotethread.zip",
+  "split": "test",
+  "labels": [
+   "T1055.002"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1003.001",
+   "T1036",
+   "T1055.003",
+   "T1055.011",
+   "T1587"
+  ],
+  "events": 692,
+  "undated": 0,
+  "alerts": {
+   "HackTool - PurpleSharp Execution": 1,
+   "HackTool - Generic Process Access": 2,
+   "Uncommon Process Access Rights For Target Image": 5,
+   "Remote Thread Creation In Uncommon Target Image": 1,
+   "Suspicious Process Parents": 1
+  }
+ },
+ {
+  "name": "reg_cmd_process_commandline_logging_disabled.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1685.001"
+  ],
+  "events": 8705,
+  "undated": 0,
+  "alerts": {
+   "Command Line Logging Turned Off": 1
+  }
+ },
+ {
+  "name": "reg_disable_eventlog_service_startuptype_modification_via_registry.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1685.001"
+  ],
+  "events": 3872,
+  "undated": 0,
+  "alerts": {
+   "Event Log Service Will Not Start Automatically": 1
+  }
+ },
+ {
+  "name": "reg_meterpreter_process_commandline_logging_disabled.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1685.001"
+  ],
+  "events": 12752,
+  "undated": 0,
+  "alerts": {
+   "Command Line Logging Turned Off": 1
+  }
+ },
+ {
+  "name": "reg_stop_event_logging_controlset001_minint_key.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685.001"
+  ],
+  "events": 4923,
+  "undated": 0,
+  "alerts": {
+   "Disable Security Events Logging Adding Reg Key MiniNt": 1
+  }
+ },
+ {
+  "name": "reg_stop_event_logging_controlset_minint_key.zip",
+  "split": "dev",
+  "labels": [
+   "T1685.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1112",
+   "T1685.001"
+  ],
+  "events": 6133,
+  "undated": 0,
+  "alerts": {
+   "Disable Security Events Logging Adding Reg Key MiniNt": 1
+  }
+ },
+ {
+  "name": "wmic_remote_xsl_jscript.zip",
+  "split": "test",
+  "labels": [
+   "T1220"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1055.011",
+   "T1057",
+   "T1059.005",
+   "T1059.007",
+   "T1220"
+  ],
+  "events": 1364,
+  "undated": 0,
+  "alerts": {
+   "Potential Process Reconnaissance via Wmic.EXE": 1,
+   "Potential Remote SquiblyTwo Technique Execution": 1,
+   "WMIC Loading Scripting Libraries": 1,
+   "Uncommon Process Access Rights For Target Image": 2
+  }
+ },
+ {
+  "name": "cmd_discover_iexplorer_version_registry.zip",
+  "split": "test",
+  "labels": [
+   "T1518"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1518"
+  ],
+  "events": 68,
+  "undated": 0,
+  "alerts": {
+   "Detected Windows Software Discovery": 1
+  }
+ },
+ {
+  "name": "cmd_seatbelt_group_user.zip",
+  "split": "dev",
+  "labels": [
+   "T1012"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1083",
+   "T1087",
+   "T1526",
+   "T1555.004"
+  ],
+  "events": 451,
+  "undated": 0,
+  "alerts": {
+   "Saved Web Passwords Read From the Vault": 1,
+   "PUA - Seatbelt Execution": 1
+  }
+ },
+ {
+  "name": "covenant_getdomaingroup_ldap_searchrequest_domain_admins.zip",
+  "split": "dev",
+  "labels": [
+   "T1069.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1001.003",
+   "T1069.002",
+   "T1087.002"
+  ],
+  "events": 619,
+  "undated": 0,
+  "alerts": {
+   "ADSI-Cache File Creation By Uncommon Tool": 1,
+   "Program in a User Folder Queried the Directory": 2
+  }
+ },
+ {
+  "name": "empire_find_localadmin_smb_svcctl_OpenSCManager.zip",
+  "split": "dev",
+  "labels": [
+   "T1069.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1010",
+   "T1021.002",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1482",
+   "T1548",
+   "T1569.002"
+  ],
+  "events": 4570,
+  "undated": 0,
+  "alerts": {
+   "Malicious PowerShell Commandlets - PoshModule": 67,
+   "SCM Database Privileged Operation": 1,
+   "SCM Database Handle Failure": 2,
+   "Service Control Manager Opened Over the Network": 1
+  }
+ },
+ {
+  "name": "empire_getsession_dcerpc_smb_srvsvc_NetSessEnum.zip",
+  "split": "test",
+  "labels": [
+   "T1049"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1201",
+   "T1482"
+  ],
+  "events": 5047,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 273,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "Malicious PowerShell Commandlets - PoshModule": 4
+  }
+ },
+ {
+  "name": "empire_shell_net_local_users.zip",
+  "split": "dev",
+  "labels": [
+   "T1087.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1087.001"
+  ],
+  "events": 1907,
+  "undated": 0,
+  "alerts": {
+   "Local Accounts Discovery": 2
+  }
+ },
+ {
+  "name": "empire_shell_net_localgroup_administrators.zip",
+  "split": "test",
+  "labels": [
+   "T1069.001"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1087.001",
+   "T1087.002"
+  ],
+  "events": 884,
+  "undated": 0,
+  "alerts": {
+   "Suspicious Group And Account Reconnaissance Activity Using Net.EXE": 2
+  }
+ },
+ {
+  "name": "empire_shell_rpc_samr_smb_group_domain_admins_standard_user.zip",
+  "split": "dev",
+  "labels": [
+   "T1069.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1069.002",
+   "T1087.001",
+   "T1087.002"
+  ],
+  "events": 1749,
+  "undated": 0,
+  "alerts": {
+   "Privileged Domain Group Read Through SAM": 2,
+   "AD Privileged Users or Groups Reconnaissance": 2,
+   "Domain Groups Listed With Net": 2,
+   "Suspicious Group And Account Reconnaissance Activity Using Net.EXE": 2
+  }
+ },
+ {
+  "name": "empire_shell_samr_EnumDomainUsers.zip",
+  "split": "dev",
+  "labels": [
+   "T1087.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1087.002",
+   "T1201"
+  ],
+  "events": 633,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 1,
+   "Domain Users Listed With Net": 2
+  }
+ },
+ {
+  "name": "cmd_sharpview_pcre_net.zip",
+  "split": "dev",
+  "labels": [
+   "T1059"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1001.003",
+   "T1033",
+   "T1049",
+   "T1059",
+   "T1069.002",
+   "T1087.002",
+   "T1135",
+   "T1482"
+  ],
+  "events": 267,
+  "undated": 0,
+  "alerts": {
+   "HackTool - SharpView Execution": 1,
+   "Program in a User Folder Queried the Directory": 1,
+   "DNS Server Discovery Via LDAP Query": 2,
+   "PCRE.NET Package Temp Files": 1,
+   "PCRE.NET Package Image Load": 3,
+   "ADSI-Cache File Creation By Uncommon Tool": 1
+  }
+ },
+ {
+  "name": "empire_launcher_vbs.zip",
+  "split": "test",
+  "labels": [
+   "T1059.005"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1685"
+  ],
+  "events": 2067,
+  "undated": 0,
+  "alerts": {
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "HackTool - Empire PowerShell Launch Parameters": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Suspicious PowerShell Invocation From Script Engines": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "psh_powershell_httplistener.zip",
+  "split": "dev",
+  "labels": [
+   "T1059.001"
+  ],
+  "verdict": "none",
+  "techniques": [],
+  "events": 110,
+  "undated": 0,
+  "alerts": {}
+ },
+ {
+  "name": "psh_python_webserver.zip",
+  "split": "test",
+  "labels": [
+   "T1059"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1686.003"
+  ],
+  "events": 2395,
+  "undated": 0,
+  "alerts": {
+   "New Firewall Rule Added Via Netsh.EXE": 2
+  }
+ },
+ {
+  "name": "covenant_copy_smb_CreateRequest.zip",
+  "split": "test",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002"
+  ],
+  "events": 506,
+  "undated": 0,
+  "alerts": {
+   "SMB Create Remote File Admin Share": 1
+  }
+ },
+ {
+  "name": "covenant_dcom_executeexcel4macro_allowed.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1203",
+   "T1547.001"
+  ],
+  "events": 8121,
+  "undated": 0,
+  "alerts": {
+   "Office Autorun Keys Modification": 7,
+   "Explorer or Office Accepted a Network Connection": 1,
+   "Office Application Initiated Network Connection To Non-Local IP": 4
+  }
+ },
+ {
+  "name": "covenant_dcom_iertutil_dll_hijack.zip",
+  "split": "test",
+  "labels": [
+   "T1021.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1021.003",
+   "T1036",
+   "T1055",
+   "T1055.011",
+   "T1070.003",
+   "T1112",
+   "T1201",
+   "T1490",
+   "T1491.001",
+   "T1574.001"
+  ],
+  "events": 37814,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 11,
+   "DCOM InternetExplorer.Application Iertutil DLL Hijack - Security": 2,
+   "SMB Create Remote File Admin Share": 1,
+   "New Root or CA or AuthRoot Certificate to Store": 1,
+   "Potential Azure Browser SSO Abuse": 1,
+   "Windows Binaries Write Suspicious Extensions": 1,
+   "RunMRU Registry Key Deletion - Registry": 2,
+   "Removal of Potential COM Hijacking Registry Keys": 1,
+   "Potentially Suspicious Desktop Background Change Via Registry": 1,
+   "Potential DCOM InternetExplorer.Application DLL Hijack": 1,
+   "Network Connection Initiated Via Notepad.EXE": 1,
+   "Potential DCOM InternetExplorer.Application DLL Hijack - Image Load": 1,
+   "Potential System DLL Sideloading From Non System Locations": 1,
+   "Uncommon Process Access Rights For Target Image": 2,
+   "Remote Thread Creation By Uncommon Source Image": 1
+  }
+ },
+ {
+  "name": "covenant_dcom_registerxll.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1059.001",
+   "T1201",
+   "T1203"
+  ],
+  "events": 5504,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 169,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "Explorer or Office Accepted a Network Connection": 1,
+   "Office Application Initiated Network Connection To Non-Local IP": 1
+  }
+ },
+ {
+  "name": "covenant_psremoting_command.zip",
+  "split": "test",
+  "labels": [
+   "T1021.006"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1010",
+   "T1021.003",
+   "T1021.006",
+   "T1059.001",
+   "T1685.001"
+  ],
+  "events": 4284,
+  "undated": 0,
+  "alerts": {
+   "SCM Database Handle Failure": 1,
+   "Remote PowerShell Sessions Network Connections (WinRM)": 3,
+   "LSASS Access From Non System Account": 9,
+   "Potentially Suspicious AccessMask Requested From LSASS": 17,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 3,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Remote PowerShell Session Host Process (WinRM)": 1,
+   "Potential Remote PowerShell Session Initiated": 3,
+   "Remote LSASS Process Access Through Windows Remote Management": 12,
+   "Suspicious Svchost Process Access": 79
+  }
+ },
+ {
+  "name": "covenant_sc_query_dcerpc_smb_svcctl.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1569.002"
+  ],
+  "events": 629,
+  "undated": 0,
+  "alerts": {
+   "Service Control Manager Opened Over the Network": 1
+  }
+ },
+ {
+  "name": "covenant_sharpsc_create_dcerpc_smb_svcctl.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1569.002"
+  ],
+  "events": 3390,
+  "undated": 0,
+  "alerts": {
+   "Service Control Manager Opened Over the Network": 2,
+   "Service Installed Right After a Remote Connection to the Service Manager": 1
+  }
+ },
+ {
+  "name": "covenant_sharpsc_query_dcerpc_smb_svcctl.zip",
+  "split": "test",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1569.002"
+  ],
+  "events": 349,
+  "undated": 0,
+  "alerts": {
+   "Service Control Manager Opened Over the Network": 1
+  }
+ },
+ {
+  "name": "covenant_sharpsc_start_dcerpc_smb_svcctl.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1021.003",
+   "T1059.001",
+   "T1087",
+   "T1569.002"
+  ],
+  "events": 6046,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 169,
+   "Service Control Manager Opened Over the Network": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Uncommon Connection to Active Directory Web Services": 5
+  }
+ },
+ {
+  "name": "covenant_sharpsc_stop_dcerpc_smb_svcctl.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1021.002",
+   "T1059",
+   "T1569.002"
+  ],
+  "events": 1264,
+  "undated": 0,
+  "alerts": {
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Service Control Manager Opened Over the Network": 1,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1
+  }
+ },
+ {
+  "name": "covenant_sharpwmi_create_dcerpc_wmi.zip",
+  "split": "dev",
+  "labels": [
+   "T1047"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1059.001",
+   "T1564.003"
+  ],
+  "events": 2343,
+  "undated": 0,
+  "alerts": {
+   "HackTool - Covenant PowerShell Launcher": 1,
+   "WmiPrvSE Spawned A Process": 1
+  }
+ },
+ {
+  "name": "covenant_wmi_remote_event_subscription_ActiveScriptEventConsumers.zip",
+  "split": "dev",
+  "labels": [
+   "T1047"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1546.003"
+  ],
+  "events": 3719,
+  "undated": 0,
+  "alerts": {
+   "WMI Persistence": 1,
+   "WMI Event Subscription": 6,
+   "WMI Persistence - Script Event Consumer": 1,
+   "WMI ActiveScriptEventConsumers Activity Via Scrcons.EXE DLL Load": 4,
+   "WMI Event Consumer Created Named Pipe": 1
+  }
+ },
+ {
+  "name": "covenant_wmi_wbemcomn_dll_hijack.zip",
+  "split": "dev",
+  "labels": [
+   "T1047"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1021.002",
+   "T1021.003",
+   "T1047",
+   "T1055",
+   "T1055.003",
+   "T1055.011",
+   "T1059",
+   "T1059.001",
+   "T1087",
+   "T1201",
+   "T1220",
+   "T1574.001"
+  ],
+  "events": 8947,
+  "undated": 0,
+  "alerts": {
+   "T1047 Wmiprvse Wbemcomn DLL Hijack": 2,
+   "SMB Create Remote File Admin Share": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Alternate PowerShell Hosts - PowerShell Module": 169,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "Creation Of Non-Existent System DLL": 1,
+   "Wmiprvse Wbemcomn DLL Hijack - File": 1,
+   "Network Connection Initiated Via Notepad.EXE": 1,
+   "WMIC Remote Command Execution": 1,
+   "Potential DLL Sideloading Of Non-Existent DLLs From System Folders": 1,
+   "Wmiprvse Wbemcomn DLL Hijack": 1,
+   "Uncommon Process Access Rights For Target Image": 2,
+   "Remote Thread Creation In Uncommon Target Image": 1,
+   "WMIC Loading Scripting Libraries": 1,
+   "Uncommon Connection to Active Directory Web Services": 5,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1
+  }
+ },
+ {
+  "name": "empire_dcom_shellwindows_stager.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1033",
+   "T1059",
+   "T1059.001",
+   "T1087.001",
+   "T1112",
+   "T1491.001",
+   "T1564.003",
+   "T1685"
+  ],
+  "events": 32706,
+  "undated": 0,
+  "alerts": {
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1,
+   "Removal of Potential COM Hijacking Registry Keys": 2,
+   "Potentially Suspicious Desktop Background Change Via Registry": 1,
+   "Explorer or Office Accepted a Network Connection": 1,
+   "Cmd Launched with Hidden Start Flags to Suspicious Targets": 2,
+   "HackTool - Empire PowerShell Launch Parameters": 3,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_msbuild_dcerpc_wmi_smb.zip",
+  "split": "dev",
+  "labels": [
+   "T1047"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1021.003",
+   "T1027.004",
+   "T1033",
+   "T1047",
+   "T1059.001",
+   "T1087.001",
+   "T1685"
+  ],
+  "events": 4559,
+  "undated": 0,
+  "alerts": {
+   "SMB Create Remote File Admin Share": 1,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "WmiPrvSE Spawned A Process": 1,
+   "Dynamic CSharp Compile Artefact": 2,
+   "Dynamic .NET Compilation Via Csc.EXE": 2,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "HackTool - Empire PowerShell Launch Parameters": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_psexec_dcerpc_tcp_svcctl.zip",
+  "split": "dev",
+  "labels": [
+   "T1021"
+  ],
+  "verdict": "parent",
+  "techniques": [
+   "T1003",
+   "T1010",
+   "T1021.002",
+   "T1027",
+   "T1033",
+   "T1059.001",
+   "T1069",
+   "T1069.001",
+   "T1069.002",
+   "T1087",
+   "T1087.001",
+   "T1087.002",
+   "T1134",
+   "T1482",
+   "T1543.003",
+   "T1548",
+   "T1564.003",
+   "T1569.002",
+   "T1685"
+  ],
+  "events": 4348,
+  "undated": 0,
+  "alerts": {
+   "SCM Database Handle Failure": 1,
+   "CobaltStrike Service Installations - Security": 1,
+   "PowerShell Scripts Installed as Services - Security": 1,
+   "Malicious PowerShell Commandlets - PoshModule": 1,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Potential CobaltStrike Service Installations - Registry": 1,
+   "PowerShell as a Service in Registry": 1,
+   "Cmd Launched with Hidden Start Flags to Suspicious Targets": 1,
+   "HackTool - Empire PowerShell Launch Parameters": 2,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1,
+   "Suspicious SYSTEM User Process Creation": 2,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "empire_psremoting_stager.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.006"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.003",
+   "T1021.006",
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1190",
+   "T1685"
+  ],
+  "events": 2744,
+  "undated": 0,
+  "alerts": {
+   "Remote PowerShell Sessions Network Connections (WinRM)": 3,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Remote PowerShell Session Host Process (WinRM)": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Potential Remote PowerShell Session Initiated": 3,
+   "HackTool - Empire PowerShell Launch Parameters": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Suspicious Processes Spawned by WinRM": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_shell_dcerpc_smb_service_dll_hijack.zip",
+  "split": "test",
+  "labels": [
+   "T1574.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1021.002",
+   "T1036",
+   "T1059.001",
+   "T1201",
+   "T1489",
+   "T1574.001"
+  ],
+  "events": 6349,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 169,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "SMB Create Remote File Admin Share": 1,
+   "Creation Of Non-Existent System DLL": 2,
+   "Potential Binary Or Script Dropper Via PowerShell": 1,
+   "Stop Windows Service Via Sc.EXE": 1,
+   "Potential DLL Sideloading Of Non-Existent DLLs From System Folders": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Windows Binaries Write Suspicious Extensions": 1,
+   "Alternate PowerShell Hosts Pipe": 1
+  }
+ },
+ {
+  "name": "empire_smbexec_dcerpc_smb_svcctl.zip",
+  "split": "dev",
+  "labels": [
+   "T1021.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1021.002",
+   "T1027",
+   "T1033",
+   "T1059",
+   "T1059.001",
+   "T1087.001",
+   "T1134",
+   "T1543.003",
+   "T1548",
+   "T1564.003",
+   "T1569.002",
+   "T1685"
+  ],
+  "events": 7504,
+  "undated": 0,
+  "alerts": {
+   "Service Control Manager Opened Over the Network": 1,
+   "CobaltStrike Service Installations - Security": 1,
+   "PowerShell Scripts Installed as Services - Security": 1,
+   "Service Installed Right After a Remote Connection to the Service Manager": 1,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Potential CobaltStrike Service Installations - Registry": 1,
+   "PowerShell as a Service in Registry": 1,
+   "Cmd Launched with Hidden Start Flags to Suspicious Targets": 2,
+   "HackTool - Empire PowerShell Launch Parameters": 3,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1,
+   "Suspicious SYSTEM User Process Creation": 3,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "empire_wmi_dcerpc_wmi_IWbemServices_ExecMethod.zip",
+  "split": "test",
+  "labels": [
+   "T1047"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1047",
+   "T1059.001",
+   "T1087.001",
+   "T1201",
+   "T1685"
+  ],
+  "events": 6383,
+  "undated": 0,
+  "alerts": {
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Alternate PowerShell Hosts - PowerShell Module": 273,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "HackTool - Empire PowerShell Launch Parameters": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "WmiPrvSE Spawned A Process": 1,
+   "Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "empire_wmic_add_user_backdoor.zip",
+  "split": "test",
+  "labels": [
+   "T1047"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1047",
+   "T1098",
+   "T1136.001"
+  ],
+  "events": 12278,
+  "undated": 0,
+  "alerts": {
+   "A Member Was Added to a Security-Enabled Global Group": 1,
+   "Local User Creation": 1,
+   "A Member Was Removed From a Security-Enabled Global Group": 1,
+   "Process Creation Attempt via Wmic.EXE": 1,
+   "WMIC Remote Command Execution": 1,
+   "New User Created Via Net.EXE": 2,
+   "WmiPrvSE Spawned A Process": 1
+  }
+ },
+ {
+  "name": "mimikatz_CVE-2020-1472_Unauthenticated_NetrServerAuthenticate2.zip",
+  "split": "dev",
+  "labels": [
+   "T1210"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1003.002",
+   "T1003.004",
+   "T1003.005",
+   "T1003.006",
+   "T1059.003",
+   "T1210"
+  ],
+  "events": 790,
+  "undated": 0,
+  "alerts": {
+   "Computer Password Changed Without Logging On": 1,
+   "Operator Bloopers Cobalt Strike Modules": 1,
+   "HackTool - Mimikatz Execution": 2
+  }
+ },
+ {
+  "name": "purplesharp_ad_playbook_I.zip",
+  "split": "dev",
+  "labels": [
+   "T1110.003",
+   "T1558.003",
+   "T1135",
+   "T1021.006"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1001.003",
+   "T1021.003",
+   "T1021.006",
+   "T1059.001",
+   "T1069.002",
+   "T1087.002",
+   "T1112",
+   "T1190",
+   "T1201",
+   "T1482",
+   "T1558.003",
+   "T1587"
+  ],
+  "events": 25993,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 273,
+   "Kerberoasting Activity - Initial Query": 5,
+   "Suspicious Kerberos RC4 Ticket Encryption": 5,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "One Address Asked for Several Service Tickets With Old Encryption": 1,
+   "Remote PowerShell Sessions Network Connections (WinRM)": 9,
+   "Password Policy Enumerated": 1,
+   "HackTool - PurpleSharp Execution": 1,
+   "Program in a User Folder Queried the Directory": 7,
+   "DNS Server Discovery Via LDAP Query": 2,
+   "ADSI-Cache File Creation By Uncommon Tool": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 2,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 5,
+   "Potential Remote PowerShell Session Initiated": 9,
+   "Remote PowerShell Session Host Process (WinRM)": 6,
+   "Non Interactive PowerShell Process Spawned": 3,
+   "Suspicious Processes Spawned by WinRM": 3,
+   "Modification of IE Registry Settings": 168
+  }
+ },
+ {
+  "name": "schtask_create.zip",
+  "split": "test",
+  "labels": [
+   "T1053.005"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1027",
+   "T1053.005",
+   "T1134"
+  ],
+  "events": 1041,
+  "undated": 0,
+  "alerts": {
+   "Suspicious SYSTEM User Process Creation": 2,
+   "Scheduled Task Creation Via Schtasks.EXE": 1,
+   "Suspicious Schtasks Schedule Type With High Privileges": 1,
+   "Suspicious Command Patterns In Scheduled Task Creation": 1,
+   "Schtasks Creation Or Modification With SYSTEM Privileges": 1
+  }
+ },
+ {
+  "name": "schtask_modification.zip",
+  "split": "dev",
+  "labels": [
+   "T1053.005"
+  ],
+  "verdict": "other",
+  "techniques": [
+   "T1003",
+   "T1027",
+   "T1134"
+  ],
+  "events": 2657,
+  "undated": 0,
+  "alerts": {
+   "Suspicious SYSTEM User Process Creation": 2
+  }
+ },
+ {
+  "name": "cmd_userinitmprlogonscript_batch.zip",
+  "split": "dev",
+  "labels": [
+   "T1037.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1037.001",
+   "T1547.001"
+  ],
+  "events": 122,
+  "undated": 0,
+  "alerts": {
+   "Potential Persistence Via Logon Scripts - CommandLine": 1,
+   "Common Autorun Keys Modification": 1,
+   "Potential Persistence Via Logon Scripts - Registry": 1,
+   "Suspicious Environment Variable Has Been Registered": 1
+  }
+ },
+ {
+  "name": "empire_persistence_registry_modification_run_keys_elevated_user.zip",
+  "split": "test",
+  "labels": [
+   "T1547.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1547.001"
+  ],
+  "events": 657,
+  "undated": 0,
+  "alerts": {
+   "CurrentVersion Autorun Keys Modification": 1,
+   "Suspicious PowerShell In Registry Run Keys": 1
+  }
+ },
+ {
+  "name": "empire_persistence_registry_modification_run_keys_standard_user.zip",
+  "split": "dev",
+  "labels": [
+   "T1547.001"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1006",
+   "T1021.003",
+   "T1040",
+   "T1059.001",
+   "T1078",
+   "T1087",
+   "T1110",
+   "T1133",
+   "T1201",
+   "T1546.003",
+   "T1547.001",
+   "T1685"
+  ],
+  "events": 40569,
+  "undated": 0,
+  "alerts": {
+   "Alternate PowerShell Hosts - PowerShell Module": 170,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "WMI Persistence": 1,
+   "External Remote SMB Logon from Public IP": 2,
+   "External Remote RDP Logon from Public IP": 2,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "CurrentVersion Autorun Keys Modification": 1,
+   "Suspicious PowerShell In Registry Run Keys": 1,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Uncommon Connection to Active Directory Web Services": 5,
+   "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools": 3,
+   "Potential Credential Dumping Activity Via LSASS": 2,
+   "New Network Trace Capture Started Via Netsh.EXE": 1
+  }
+ },
+ {
+  "name": "empire_schtasks_creation_execution_elevated_user.zip",
+  "split": "dev",
+  "labels": [
+   "T1053.005"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003.001",
+   "T1006",
+   "T1027",
+   "T1040",
+   "T1053.005",
+   "T1059.001",
+   "T1059.005",
+   "T1078",
+   "T1110",
+   "T1133",
+   "T1140",
+   "T1201",
+   "T1218",
+   "T1546.003",
+   "T1547.001",
+   "T1685"
+  ],
+  "events": 59399,
+  "undated": 0,
+  "alerts": {
+   "Password Policy Enumerated": 4,
+   "Alternate PowerShell Hosts - PowerShell Module": 170,
+   "Password Policy Discovery With Get-AdDefaultDomainPasswordPolicy": 1,
+   "WMI Persistence": 1,
+   "External Remote SMB Logon from Public IP": 1,
+   "External Remote RDP Logon from Public IP": 2,
+   "AMSI Bypass Pattern Assembly GetType": 2,
+   "Suspicious PowerShell Invocations - Specific": 2,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2,
+   "Base64 Encoded PowerShell Command Detected": 1,
+   "Scheduled Task Creation Via Schtasks.EXE": 1,
+   "Suspicious Schtasks Schedule Type With High Privileges": 1,
+   "Suspicious Command Patterns In Scheduled Task Creation": 1,
+   "Schtasks Creation Or Modification With SYSTEM Privileges": 1,
+   "Windows Shell/Scripting Processes Spawning Suspicious Programs": 1,
+   "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools": 3,
+   "Potential Credential Dumping Activity Via LSASS": 2,
+   "CurrentVersion Autorun Keys Modification": 1,
+   "New Network Trace Capture Started Via Netsh.EXE": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 1
+  }
+ },
+ {
+  "name": "empire_schtasks_creation_standard_user.zip",
+  "split": "dev",
+  "labels": [
+   "T1053.005"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1027",
+   "T1053.005",
+   "T1059.001",
+   "T1059.005",
+   "T1140",
+   "T1218"
+  ],
+  "events": 1297,
+  "undated": 0,
+  "alerts": {
+   "Base64 Encoded PowerShell Command Detected": 1,
+   "Scheduled Task Creation Via Schtasks.EXE": 1,
+   "Suspicious Command Patterns In Scheduled Task Creation": 1,
+   "Windows Shell/Scripting Processes Spawning Suspicious Programs": 1
+  }
+ },
+ {
+  "name": "empire_wmi_local_event_subscriptions_elevated_user.zip",
+  "split": "test",
+  "labels": [
+   "T1546.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1003.001",
+   "T1006",
+   "T1021.003",
+   "T1027",
+   "T1033",
+   "T1040",
+   "T1047",
+   "T1059",
+   "T1059.001",
+   "T1059.005",
+   "T1078",
+   "T1087.001",
+   "T1110",
+   "T1112",
+   "T1133",
+   "T1134",
+   "T1201",
+   "T1491.001",
+   "T1546.003",
+   "T1685",
+   "T1685.001"
+  ],
+  "events": 79896,
+  "undated": 0,
+  "alerts": {
+   "Suspicious PowerShell Invocations - Generic - PowerShell Module": 171,
+   "WMI Persistence": 3,
+   "Password Policy Enumerated": 13,
+   "Potentially Suspicious AccessMask Requested From LSASS": 6,
+   "External Remote SMB Logon from Public IP": 1,
+   "External Remote RDP Logon from Public IP": 2,
+   "Alternate PowerShell Hosts - PowerShell Module": 1,
+   "Successful Account Login Via WMI": 1,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "WMI Event Subscription": 3,
+   "Suspicious Scripting in a WMI Consumer": 1,
+   "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools": 3,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 6,
+   "Potential Credential Dumping Activity Via LSASS": 2,
+   "New Network Trace Capture Started Via Netsh.EXE": 1,
+   "PSScriptPolicyTest Creation By Uncommon Process": 2,
+   "Suspicious WSMAN Provider Image Loads": 1,
+   "Alternate PowerShell Hosts Pipe": 1,
+   "Removal of Potential COM Hijacking Registry Keys": 1,
+   "Potentially Suspicious Desktop Background Change Via Registry": 1,
+   "HackTool - SysmonEnte Execution": 46,
+   "Windows Defender Exclusions Added - Registry": 13,
+   "WMI Persistence - Command Line Event Consumer": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Net WebClient Casing Anomalies": 1,
+   "Suspicious SYSTEM User Process Creation": 1,
+   "Potential WMI Lateral Movement WmiPrvSE Spawned PowerShell": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1,
+   "Several Discovery Commands in a Short Time": 1
+  }
+ },
+ {
+  "name": "proxylogon_ssrf_rce_poc.zip",
+  "split": "test",
+  "labels": [
+   "T1505.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1003",
+   "T1027",
+   "T1033",
+   "T1046",
+   "T1059",
+   "T1087.001",
+   "T1134",
+   "T1190",
+   "T1505.003"
+  ],
+  "events": 10487,
+  "undated": 0,
+  "alerts": {
+   "Suspicious SYSTEM User Process Creation": 1,
+   "Python Initiated Connection": 10,
+   "Suspicious Process By Web Server Process": 2,
+   "Potential CobaltStrike Process Patterns": 2,
+   "Local Accounts Discovery": 2,
+   "Whoami.EXE Execution From Privileged Process": 2
+  }
+ },
+ {
+  "name": "cmd_service_mod_fax.zip",
+  "split": "test",
+  "labels": [
+   "T1543.003"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1059.001",
+   "T1543.003",
+   "T1548",
+   "T1569.002",
+   "T1574.011"
+  ],
+  "events": 437,
+  "undated": 0,
+  "alerts": {
+   "PowerShell as a Service in Registry": 1,
+   "Suspicious Service Path Modification": 1,
+   "Potential Persistence Attempt Via Existing Service Tampering": 2,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Suspicious PowerShell Parent Process": 1,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1
+  }
+ },
+ {
+  "name": "empire_uac_shellapi_fodhelper.zip",
+  "split": "dev",
+  "labels": [
+   "T1548.002"
+  ],
+  "verdict": "exact",
+  "techniques": [
+   "T1033",
+   "T1059.001",
+   "T1087.001",
+   "T1112",
+   "T1546.001",
+   "T1548.002",
+   "T1685"
+  ],
+  "events": 4139,
+  "undated": 0,
+  "alerts": {
+   "Suspicious PowerShell Invocations - Generic": 1,
+   "Suspicious PowerShell Invocations - Generic - PowerShell Module": 96,
+   "AMSI Bypass Pattern Assembly GetType": 1,
+   "Suspicious PowerShell Invocations - Specific": 1,
+   "Local Accounts Discovery": 3,
+   "Group Membership Reconnaissance Via Whoami.EXE": 2,
+   "Removal of Potential COM Hijacking Registry Keys": 2,
+   "Bypass UAC Using DelegateExecute": 1,
+   "Shell Open Registry Keys Manipulation": 1,
+   "HackTool - Empire PowerShell Launch Parameters": 2,
+   "HackTool - Empire PowerShell UAC Bypass": 1,
+   "Suspicious Execution of Powershell with Base64": 2,
+   "Non Interactive PowerShell Process Spawned": 2,
+   "Bypass UAC via Fodhelper.exe": 1,
+   "Net WebClient Casing Anomalies": 1
+  }
+ }
+]
