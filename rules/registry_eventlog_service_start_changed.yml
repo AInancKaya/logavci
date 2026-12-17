@@ -1,0 +1,24 @@
+title: Event Log Service Will Not Start Automatically
+id: a0d9f5d8-1423-5845-9a45-e5b3be0c7c07
+name: registry_eventlog_service_start_changed
+status: experimental
+description: The start type of the Windows Event Log service was set to manual or disabled; after a restart
+  nothing is logged.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.defense-impairment
+- attack.t1685.001
+logsource:
+  product: windows
+  category: registry_set
+detection:
+  selection:
+    TargetObject|endswith: \Services\EventLog\Start
+    Details:
+    - DWORD (0x00000003)
+    - DWORD (0x00000004)
+  condition: selection
+falsepositives:
+- None known
+level: high

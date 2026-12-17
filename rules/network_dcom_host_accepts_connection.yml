@@ -1,0 +1,29 @@
+title: Explorer or Office Accepted a Network Connection
+id: 276a64a2-d38e-5875-9b7a-25d968f9e59a
+name: network_dcom_host_accepts_connection
+status: experimental
+description: Desktop programs do not listen for other computers. They do when they are controlled remotely
+  through DCOM.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.lateral-movement
+- attack.t1021.003
+logsource:
+  product: windows
+  category: network_connection
+detection:
+  selection:
+    Image|endswith:
+    - \explorer.exe
+    - \EXCEL.EXE
+    - \WINWORD.EXE
+    - \POWERPNT.EXE
+    - \OUTLOOK.EXE
+    - \VISIO.EXE
+    - \mmc.exe
+    Initiated: 'false'
+  condition: selection
+falsepositives:
+- Unusual Office add-ins
+level: high

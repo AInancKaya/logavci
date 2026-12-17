@@ -1,0 +1,17 @@
+title: Service Installed
+id: e9caa1a7-d20b-56fe-b05a-ac47493f0184
+name: base_service_installed
+status: experimental
+description: Feeds correlation rules.
+author: AInancKaya
+date: '2026-12-17'
+tags: []
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4697
+  condition: selection
+falsepositives: []
+level: informational

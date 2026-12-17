@@ -1,0 +1,29 @@
+title: Privileged Domain Group Read Through SAM
+id: c94cb722-8a35-5173-8d59-2bb09b51fd10
+name: security_privileged_group_read
+status: experimental
+description: A user account read the members of Domain Admins, Schema Admins or Enterprise Admins.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.discovery
+- attack.t1069.002
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4661
+    ObjectType: SAM_GROUP
+    ObjectName|startswith: S-1-5-21-
+    ObjectName|endswith:
+    - '-512'
+    - '-518'
+    - '-519'
+  filter_computer:
+    SubjectUserName|endswith: $
+  condition: selection and not filter_computer
+falsepositives:
+- Identity management tools
+- Administrators
+level: medium

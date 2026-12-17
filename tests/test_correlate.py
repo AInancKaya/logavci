@@ -3,7 +3,7 @@ from datetime import UTC, datetime, timedelta
 import pytest
 
 from logavci.correlate import parse_correlation, scan
-from logavci.evaluate import verdict
+from logavci.evaluate import chance, verdict
 from logavci.incidents import build_incidents
 from logavci.sigma import SigmaError, parse_rule
 
@@ -105,3 +105,10 @@ def test_verdict():
     assert verdict(labels, {"T1003.001"}) == "parent"
     assert verdict(labels, {"T1059"}) == "other"
     assert verdict(labels, set()) == "none"
+
+
+def test_chance_is_high_for_a_rule_set_that_always_fires():
+    everything = ["T1", "T2", "T3"]
+    noisy = [{"labels": [t], "techniques": everything} for t in everything]
+    precise = [{"labels": [t], "techniques": [t]} for t in everything]
+    assert (chance(noisy), chance(precise)) == (1.0, 0.0)

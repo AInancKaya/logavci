@@ -1,0 +1,22 @@
+title: Service Depending on the Event Log Disabled
+id: 292ae7e7-c273-5721-8b76-99677bfcced0
+name: registry_eventlog_dependent_disabled
+status: experimental
+description: Network List Service was disabled. It depends on the Event Log service and restarts it, so
+  it is turned off before the log is stopped.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.defense-impairment
+- attack.t1685.001
+logsource:
+  product: windows
+  category: registry_set
+detection:
+  selection:
+    TargetObject|endswith: \Services\netprofm\Start
+    Details: DWORD (0x00000004)
+  condition: selection
+falsepositives:
+- System hardening scripts
+level: medium

@@ -1,0 +1,22 @@
+title: Service Ticket With Old Encryption
+id: 888051e5-98b9-50ab-968d-6d133ffcaa07
+name: base_kerberos_rc4_ticket
+status: experimental
+description: Feeds correlation rules.
+author: AInancKaya
+date: '2026-12-17'
+tags: []
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4769
+    TicketEncryptionType: '0x17'
+  ordinary:
+    ServiceName|endswith:
+    - $
+    - krbtgt
+  condition: selection and not ordinary
+falsepositives: []
+level: informational

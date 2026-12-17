@@ -1,0 +1,29 @@
+title: Domain Groups Listed With Net
+id: 629cd162-f147-51c8-a14c-6b1459e138fc
+name: process_net_domain_groups
+status: experimental
+description: net.exe was used to list groups of the domain or their members.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.discovery
+- attack.t1069.002
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  tool:
+    Image|endswith:
+    - \net.exe
+    - \net1.exe
+    CommandLine|contains: ' /do'
+  what:
+    CommandLine|re: (?i)\s(local)?groups?\s
+  changes:
+    CommandLine|contains:
+    - /add
+    - /del
+  condition: tool and what and not changes
+falsepositives:
+- Administrators
+level: low

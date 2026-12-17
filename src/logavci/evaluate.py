@@ -48,16 +48,33 @@ def measure(folders: tuple[Path, ...], recording: Recording) -> dict:
         "split": recording.split,
         "labels": recording.techniques,
         "verdict": verdict(recording.techniques, found),
+        "techniques": sorted(found),
         "events": result.events,
         "undated": result.undated,
         "alerts": dict(Counter(a.rule.title for a in result.alerts)),
     }
 
 
+def chance(rows: list[dict]) -> float:
+    """How often a recording would count as detected if it had another recording's label.
+
+    Some rules fire on ordinary background activity. A rule set that fires everywhere gets a high
+    detection rate and a high chance rate; only the distance between the two means something.
+    """
+    rates = []
+    for row in rows:
+        others = [set(o["labels"]) for o in rows if not set(o["labels"]) & set(row["labels"])]
+        if others:
+            rates.append(sum(bool(o & set(row["techniques"])) for o in others) / len(others))
+    return sum(rates) / len(rates) if rates else 0.0
+
+
 def summary(rows: list[dict]) -> str:
     out = []
-    for split in ("dev", "test"):
-        part = [r for r in rows if r["split"] == split]
+    known = {t for r in load_index() if r.split == "dev" for t in r.techniques}
+    parts = {split: [r for r in rows if r["split"] == split] for split in ("dev", "test")}
+    parts["test, technique not in dev"] = [r for r in parts["test"] if not known & set(r["labels"])]
+    for split, part in parts.items():
         if not part:
             continue
         count = Counter(r["verdict"] for r in part)
@@ -68,7 +85,7 @@ def summary(rows: list[dict]) -> str:
             f"{split}: exact {count['exact']}/{len(part)} "
             f"({100 * count['exact'] / len(part):.0f}%, CI {100 * low:.0f}-{100 * high:.0f}), "
             f"same parent technique +{count['parent']}, only other techniques {count['other']}, "
-            f"no alert {count['none']}; {10000 * alerts / events:.1f} alerts per 10,000 events"
+            f"no alert {count['none']}; by chance {100 * chance(part):.0f}%; {10000 * alerts / events:.1f} alerts per 10,000 events"
         )
     return "\n".join(out)
 

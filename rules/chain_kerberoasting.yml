@@ -1,0 +1,24 @@
+title: One Address Asked for Several Service Tickets With Old Encryption
+id: 76859e3a-600c-5d51-a4d6-de10f724d42a
+name: chain_kerberoasting
+status: experimental
+description: 'Kerberoasting: tickets encrypted with RC4 can be taken away and cracked to get the passwords
+  of service accounts.'
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.credential-access
+- attack.t1558.003
+correlation:
+  type: value_count
+  rules:
+  - 888051e5-98b9-50ab-968d-6d133ffcaa07
+  group-by:
+  - IpAddress
+  timespan: 10m
+  condition:
+    gte: 3
+    field: ServiceName
+falsepositives:
+- Old software that only supports RC4
+level: high

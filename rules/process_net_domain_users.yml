@@ -1,0 +1,29 @@
+title: Domain Users Listed With Net
+id: 55ac8f82-92fa-5b5e-b3b9-075121f8a7e8
+name: process_net_domain_users
+status: experimental
+description: net.exe was used to list the accounts of the domain.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.discovery
+- attack.t1087.002
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  tool:
+    Image|endswith:
+    - \net.exe
+    - \net1.exe
+    CommandLine|contains: ' /do'
+  what:
+    CommandLine|re: (?i)\susers?\s
+  changes:
+    CommandLine|contains:
+    - /add
+    - /del
+  condition: tool and what and not changes
+falsepositives:
+- Administrators
+level: low

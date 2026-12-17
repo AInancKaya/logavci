@@ -1,0 +1,23 @@
+title: Failed Logon
+id: 66dd9d61-a672-5645-aed1-0053266c1d64
+name: base_failed_logon
+status: experimental
+description: Feeds correlation rules.
+author: AInancKaya
+date: '2026-12-17'
+tags: []
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4625
+  no_address:
+    IpAddress:
+    - '-'
+    - 127.0.0.1
+    - ::1
+    - null
+  condition: selection and not no_address
+falsepositives: []
+level: informational

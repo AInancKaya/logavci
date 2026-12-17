@@ -1,0 +1,24 @@
+title: Several Discovery Commands in a Short Time
+id: 2fb31b76-5cc9-5528-ae41-a5aff4c3bcf2
+name: chain_discovery_burst
+status: experimental
+description: Someone is finding out where they are. One of these commands is normal; four different ones
+  in five minutes are not.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.discovery
+correlation:
+  type: value_count
+  rules:
+  - 8d35b4e1-e13d-5068-914e-96ec99593a02
+  group-by:
+  - Hostname
+  - User
+  timespan: 5m
+  condition:
+    gte: 4
+    field: Image
+falsepositives:
+- Support and inventory scripts
+level: medium

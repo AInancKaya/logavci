@@ -1,0 +1,22 @@
+title: InstallUtil Opened a Network Connection
+id: 0a31ea68-fcc9-57dd-9456-80b9abf00fb8
+name: network_installutil
+status: experimental
+description: InstallUtil.exe installs local components and has no reason to use the network; attackers
+  use it to run their own code.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.stealth
+- attack.t1218.004
+logsource:
+  product: windows
+  category: network_connection
+detection:
+  selection:
+    Image|endswith: \InstallUtil.exe
+    Initiated: 'true'
+  condition: selection
+falsepositives:
+- None known
+level: high

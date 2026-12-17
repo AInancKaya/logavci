@@ -1,0 +1,22 @@
+title: Command Line Logging Turned Off
+id: 57828b36-6d4b-5d86-a746-9680d18cc9c9
+name: registry_commandline_logging_off
+status: experimental
+description: Process creation events stop carrying the command line, which hides what later programs were
+  told to do.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.defense-impairment
+- attack.t1685.001
+logsource:
+  product: windows
+  category: registry_set
+detection:
+  selection:
+    TargetObject|endswith: \Policies\System\Audit\ProcessCreationIncludeCmdLine_Enabled
+    Details: DWORD (0x00000000)
+  condition: selection
+falsepositives:
+- A policy change made on purpose
+level: high

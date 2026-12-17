@@ -1,0 +1,24 @@
+title: Service Installed Right After a Remote Connection to the Service Manager
+id: bb1564b6-1b5d-58c5-97df-77ddeb54871d
+name: chain_remote_service_install
+status: experimental
+description: 'The pattern of PsExec and similar tools: connect to the service manager over the network,
+  then install a service.'
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.lateral-movement
+- attack.t1021.002
+- attack.execution
+- attack.t1569.002
+correlation:
+  type: temporal_ordered
+  rules:
+  - 6a6e53b7-7b3c-5942-8786-f79ab9fea180
+  - e9caa1a7-d20b-56fe-b05a-ac47493f0184
+  group-by:
+  - Hostname
+  timespan: 2m
+falsepositives:
+- PsExec or deployment tools used by administrators
+level: high

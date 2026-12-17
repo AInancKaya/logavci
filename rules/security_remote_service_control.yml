@@ -1,0 +1,27 @@
+title: Service Control Manager Opened Over the Network
+id: 6a6e53b7-7b3c-5942-8786-f79ab9fea180
+name: security_remote_service_control
+status: experimental
+description: A user account opened the svcctl pipe on another computer, the channel used to query, create,
+  start or stop services remotely.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.lateral-movement
+- attack.t1021.002
+- attack.execution
+- attack.t1569.002
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 5145
+    ShareName|endswith: \IPC$
+    RelativeTargetName: svcctl
+  filter_computer:
+    SubjectUserName|endswith: $
+  condition: selection and not filter_computer
+falsepositives:
+- Administrators managing services remotely
+level: medium

@@ -1,0 +1,35 @@
+title: Program in a User Folder Queried the Directory
+id: e1f2ba15-a4d1-5915-a2cf-1417a1968ada
+name: network_ldap_from_user_folder
+status: experimental
+description: A program started from a user-writable folder connected to the LDAP service of a domain controller.
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.discovery
+- attack.t1087.002
+- attack.t1069.002
+logsource:
+  product: windows
+  category: network_connection
+detection:
+  selection:
+    Initiated: 'true'
+    DestinationPort:
+    - 389
+    - 636
+    - 3268
+    - 3269
+    Image|contains:
+    - \Users\
+    - \ProgramData\
+    - \Temp\
+    - \Public\
+  known:
+    Image|contains:
+    - \AppData\Local\Microsoft\
+    - \ProgramData\Microsoft\Windows Defender\
+  condition: selection and not known
+falsepositives:
+- Portable administration tools
+level: medium

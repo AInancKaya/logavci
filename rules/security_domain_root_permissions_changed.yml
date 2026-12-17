@@ -1,0 +1,24 @@
+title: Permissions of the Domain Root Changed
+id: e0cad493-6508-5968-85f5-bfb84ad89046
+name: security_domain_root_permissions_changed
+status: experimental
+description: The access list of the domain object itself was changed, for example to give an account the
+  right to copy all password hashes (DCSync).
+author: AInancKaya
+date: '2026-12-17'
+tags:
+- attack.defense-impairment
+- attack.t1222.001
+- attack.persistence
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 5136
+    AttributeLDAPDisplayName: nTSecurityDescriptor
+    ObjectDN|re: (?i)^DC=[^,]+(,DC=[^,]+)+$
+  condition: selection
+falsepositives:
+- Installation of Exchange or other directory software
+level: high
