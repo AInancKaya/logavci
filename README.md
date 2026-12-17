@@ -1,7 +1,18 @@
 # logavci
 
+[![CI](https://github.com/AInancKaya/logavci/actions/workflows/ci.yml/badge.svg)](https://github.com/AInancKaya/logavci/actions/workflows/ci.yml)
+
 Finds attacks in Windows event logs. It runs [Sigma](https://sigmahq.io) detection rules, joins the
 alerts of one computer into incidents, and shows how far the attack got in MITRE ATT&CK terms.
+
+![Report of one attack recording: an incident with its ATT&CK path and the alerts behind it](docs/img/report.png)
+
+```mermaid
+flowchart LR
+    L[".evtx, JSON, archives"] --> E[events] --> M[rule engine]
+    S["Sigma rules"] --> M
+    M --> C["correlations<br>(order, count, time)"] --> I["incidents<br>per computer"] --> R["text, JSON, HTML"]
+```
 
 ```
 $ logavci empire_psexec.zip --rules sigma/rules/windows
@@ -18,7 +29,7 @@ $ logavci empire_psexec.zip --rules sigma/rules/windows
 
 ```bash
 uv sync
-uv run logavci LOG.json                      # JSON lines, .zip or .tar.gz
+uv run logavci Security.evtx                 # also JSON lines, .zip, .tar.gz or a folder
 uv run logavci LOG.json --html report.html   # report you can send to someone
 uv run logavci LOG.json --rules PATH         # add your own or the public Sigma rules
 ```
@@ -50,6 +61,21 @@ What this says:
   own for this reason: it fired in 21 of 62 `dev` recordings.
 - The set is small, so the difference between 57% and 63% on `test` is within the noise.
 
+### A second test, with logs from somewhere else
+
+The 261 `.evtx` files of [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES) come from other
+people, tools and years. They are labelled only with a **tactic**, an easier question than the technique above, so
+these numbers cannot be compared with the first table. Run once, after the rules were frozen.
+
+| Rules | Right tactic | By chance |
+|---|---|---|
+| Public SigmaHQ rules | 121 (46%) | 16% |
+| Mine alone | 8 (3%, CI 2-6) | 0% |
+| Both | **125 (48%, CI 42-54)** | 16% |
+
+My rules did not carry over: they add 4 files to what the public rules find. The public rules are flattered here,
+because many of them were written with these very samples. Details and the plan: [docs/design.md](docs/design.md).
+
 ### A trap on the way
 
 The first run gave the public rules 43% on `dev`. The cause was not the rules: ATT&CK had renumbered
@@ -75,7 +101,7 @@ new ones. Both are now translated with MITRE's own "revoked by" records.
 - Some public rules may have been written with these same recordings in mind, which would flatter
   the public rule set.
 - Some labels are debatable. Recordings were not relabelled to improve the score.
-- It reads exported JSON, not `.evtx` files, and does not watch logs live.
+- It does not watch logs live. Damaged `.evtx` records are skipped, and the number is reported.
 - Logs are treated as hostile input: archives are read in memory with size limits, and reports
   contain no scripts.
 
@@ -86,6 +112,10 @@ uv run python -m logavci.dataset    # downloads about 65 MB into data/
 git clone https://github.com/SigmaHQ/sigma data/sigma
 git -C data/sigma checkout f4a212d3de9f708b25982eac20488578be00dc20
 uv run python -m logavci.evaluate rules data/sigma/rules/windows --out results/both.json
+
+git clone https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES data/evtx-samples
+git -C data/evtx-samples checkout 4ceed2f4706daf601c212a8f91c113dd85349a2c
+uv run python -m logavci.external rules data/sigma/rules/windows --out results/evtx_both.json
 ```
 
 ## Türkçe özet
@@ -93,12 +123,13 @@ uv run python -m logavci.evaluate rules data/sigma/rules/windows --out results/b
 Windows olay kayıtlarında saldırı arar: Sigma kurallarını çalıştırır, uyarıları bilgisayar bazında
 olaylara birleştirir ve saldırının hangi aşamaya geldiğini gösterir. Gerçek saldırı araçlarının 108
 kaydında ölçüldü. Kural yazarken hiç bakılmayan 46 kaydın 29'unda (%63) doğru tekniği buldu; yalnızca
-herkese açık kurallarla bu sayı 26'ydı. Fark küçük ve rastlantı sınırları içinde.
+herkese açık kurallarla bu sayı 26'ydı. Fark küçük ve rastlantı sınırları içinde. Başkalarının 261 `.evtx` kaydında
+ise kendi kurallarım yalnızca %3 doğru taktik buldu; herkese açık kurallarla birlikte %48.
 
 ## Credits
 
 Built with help from Claude (Anthropic) for code and text. Recordings: OTRF Security-Datasets (MIT).
-Public rules: SigmaHQ (Detection Rule License), not included here. ATT&CK data: © The MITRE
+Samples of the second test: EVTX-ATTACK-SAMPLES (GPL-3.0), not included. Public rules: SigmaHQ (Detection Rule License), not included here. ATT&CK data: © The MITRE
 Corporation, used under its [terms](https://attack.mitre.org/resources/legal-and-branding/terms-of-use/).
 
 MIT License.

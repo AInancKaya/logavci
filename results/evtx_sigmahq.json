@@ -1,0 +1,3152 @@
+[
+ {
+  "name": "Command and Control/DE_RDP_Tunnel_5156.evtx",
+  "folder": "Command and Control",
+  "events": 101,
+  "tactics": [
+   "command-and-control",
+   "defense-impairment",
+   "lateral-movement",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "RDP over Reverse SSH Tunnel WFP": 4,
+   "Admin User Remote Logon": 1,
+   "RDP Login from Localhost": 1
+  }
+ },
+ {
+  "name": "Command and Control/DE_RDP_Tunneling_4624.evtx",
+  "folder": "Command and Control",
+  "events": 18,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "RDP Login from Localhost": 1
+  }
+ },
+ {
+  "name": "Command and Control/DE_RDP_Tunneling_TerminalServices-RemoteConnectionManagerOperational_1149.evtx",
+  "folder": "Command and Control",
+  "events": 228,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Command and Control/DE_sysmon-3-rdp-tun.evtx",
+  "folder": "Command and Control",
+  "events": 73,
+  "tactics": [
+   "command-and-control",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Suspicious Plink Port Forwarding": 1,
+   "Potential Remote Desktop Tunneling": 1,
+   "Outbound RDP Connections Over Non-Standard Tools": 2
+  }
+ },
+ {
+  "name": "Command and Control/bits_openvpn.evtx",
+  "folder": "Command and Control",
+  "events": 1537,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Command and Control/tunna_iis_rdp_smb_tunneling_sysmon_3.evtx",
+  "folder": "Command and Control",
+  "events": 12,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Outbound RDP Connections Over Non-Standard Tools": 2
+  }
+ },
+ {
+  "name": "Credential Access/4794_DSRM_password_change_t1098.evtx",
+  "folder": "Credential Access",
+  "events": 1,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Password Change on Directory Service Restore Mode (DSRM) Account": 1
+  }
+ },
+ {
+  "name": "Credential Access/ACL_ForcePwd_SPNAdd_User_Computer_Accounts.evtx",
+  "folder": "Credential Access",
+  "events": 55,
+  "tactics": [
+   "defense-impairment",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Windows Default Domain GPO Modification": 22
+  }
+ },
+ {
+  "name": "Credential Access/CA_4624_4625_LogonType2_LogonProc_chrome.evtx",
+  "folder": "Credential Access",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/CA_DCSync_4662.evtx",
+  "folder": "Credential Access",
+  "events": 3,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Active Directory Replication from Non Machine Account - DcSync Indicator": 3
+  }
+ },
+ {
+  "name": "Credential Access/CA_Mimikatz_Memssp_Default_Logs_Sysmon_11.evtx",
+  "folder": "Credential Access",
+  "events": 1,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "HackTool - Mimikatz Kirbi File Creation": 1
+  }
+ },
+ {
+  "name": "Credential Access/CA_PetiPotam_etw_rpc_efsr_5_6.evtx",
+  "folder": "Credential Access",
+  "events": 29109,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/CA_chrome_firefox_opera_4663.evtx",
+  "folder": "Credential Access",
+  "events": 5,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Credential Access/CA_hashdump_4663_4656_lsass_access.evtx",
+  "folder": "Credential Access",
+  "events": 2,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "LSASS Access From Non System Account": 1,
+   "Potentially Suspicious AccessMask Requested From LSASS": 2
+  }
+ },
+ {
+  "name": "Credential Access/CA_keefarce_keepass_credump.evtx",
+  "folder": "Credential Access",
+  "events": 5,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Remote Thread Created In KeePass.EXE": 1
+  }
+ },
+ {
+  "name": "Credential Access/CA_keepass_KeeThief_Get-KeePassDatabaseKey.evtx",
+  "folder": "Credential Access",
+  "events": 2,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Remote Thread Created In KeePass.EXE": 2
+  }
+ },
+ {
+  "name": "Credential Access/CA_protectedstorage_5145_rpc_masterkey.evtx",
+  "folder": "Credential Access",
+  "events": 1,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Protected Storage Service Access": 1
+  }
+ },
+ {
+  "name": "Credential Access/CA_sysmon_hashdump_cmd_meterpreter.evtx",
+  "folder": "Credential Access",
+  "events": 9,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Password Dumper Remote Thread in LSASS": 2,
+   "Potentially Suspicious GrantedAccess Flags On LSASS": 1
+  }
+ },
+ {
+  "name": "Credential Access/CA_teamviewer-dumper_sysmon_10.evtx",
+  "folder": "Credential Access",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/LsassSilentProcessExit_process_exit_monitor_3001_lsass.evtx",
+  "folder": "Credential Access",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/MSSQL_multiple_failed_logon_EventID_18456.evtx",
+  "folder": "Credential Access",
+  "events": 10,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "MSSQL Server Failed Logon": 10
+  }
+ },
+ {
+  "name": "Credential Access/Powershell_4104_MiniDumpWriteDump_Lsass.evtx",
+  "folder": "Credential Access",
+  "events": 4,
+  "tactics": [
+   "credential-access",
+   "discovery",
+   "execution"
+  ],
+  "alerts": {
+   "Malicious PowerShell Keywords": 1,
+   "Suspicious Process Discovery With Get-Process": 1,
+   "PowerShell Get-Process LSASS in ScriptBlock": 1
+  }
+ },
+ {
+  "name": "Credential Access/Sysmon13_MachineAccount_Password_Hash_Changed_via_LsarSetSecret.evtx",
+  "folder": "Credential Access",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/Sysmon_13_Local_Admin_Password_Changed.evtx",
+  "folder": "Credential Access",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/Zerologon_CVE-2020-1472_DFIR_System_NetLogon_Error_EventID_5805.evtx",
+  "folder": "Credential Access",
+  "events": 2,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Important Windows Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Credential Access/Zerologon_VoidSec_CVE-2020-1472_4626_LT3_Anonym_follwedby_4742_DC_Anony_DC.evtx",
+  "folder": "Credential Access",
+  "events": 9,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Credential Access/babyshark_mimikatz_powershell.evtx",
+  "folder": "Credential Access",
+  "events": 33,
+  "tactics": [
+   "defense-impairment",
+   "discovery",
+   "execution"
+  ],
+  "alerts": {
+   "Sysmon Configuration Change": 2,
+   "Sysmon Configuration Update": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Local Accounts Discovery": 2
+  }
+ },
+ {
+  "name": "Credential Access/dc_applog_ntdsutil_dfir_325_326_327.evtx",
+  "folder": "Credential Access",
+  "events": 4,
+  "tactics": [
+   "credential-access",
+   "execution"
+  ],
+  "alerts": {
+   "Ntdsutil Abuse": 4,
+   "Dump Ntds.dit To Suspicious Location": 1
+  }
+ },
+ {
+  "name": "Credential Access/discovery_sysmon_1_iis_pwd_and_config_discovery_appcmd.evtx",
+  "folder": "Credential Access",
+  "events": 40,
+  "tactics": [
+   "credential-access",
+   "discovery",
+   "execution",
+   "persistence"
+  ],
+  "alerts": {
+   "Suspicious Encoded PowerShell Command Line": 1,
+   "Suspicious PowerShell Encoded Command Patterns": 1,
+   "Suspicious Execution of Powershell with Base64": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Suspicious PowerShell Parent Process": 1,
+   "Webshell Hacking Activity Patterns": 1,
+   "Webshell Detection With Command Line Keywords": 1,
+   "Suspicious Process By Web Server Process": 1,
+   "Microsoft IIS Service Account Password Dumped": 18
+  }
+ },
+ {
+  "name": "Credential Access/etw_rpc_zerologon.evtx",
+  "folder": "Credential Access",
+  "events": 415,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/kerberos_pwd_spray_4771.evtx",
+  "folder": "Credential Access",
+  "events": 12,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Credential Access/phish_windows_credentials_powershell_scriptblockLog_4104.evtx",
+  "folder": "Credential Access",
+  "events": 2,
+  "tactics": [
+   "command-and-control",
+   "credential-access",
+   "discovery",
+   "execution",
+   "persistence"
+  ],
+  "alerts": {
+   "Suspicious FromBase64String Usage On Gzip Archive - Ps Script": 1,
+   "Manipulation of User Computer or Group Security Principals Across AD": 1,
+   "PowerShell Credential Prompt": 1,
+   "Suspicious PowerShell Get Current User": 1
+  }
+ },
+ {
+  "name": "Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx",
+  "folder": "Credential Access",
+  "events": 20,
+  "tactics": [
+   "credential-access",
+   "stealth"
+  ],
+  "alerts": {
+   "Hacktool Execution - Imphash": 1,
+   "LSASS Dump Keyword In CommandLine": 2,
+   "Windows Processes Suspicious Parent Directory": 2,
+   "LSASS Process Memory Dump Files": 1,
+   "Potential Credential Dumping Activity Via LSASS": 1,
+   "RunMRU Registry Key Deletion - Registry": 1,
+   "Uncommon Svchost Parent Process": 1
+  }
+ },
+ {
+  "name": "Credential Access/remote_pwd_reset_rpc_mimikatz_postzerologon_target_DC.evtx",
+  "folder": "Credential Access",
+  "events": 7,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Credential Access/remote_sam_registry_access_via_backup_operator_priv.evtx",
+  "folder": "Credential Access",
+  "events": 31,
+  "tactics": [
+   "defense-impairment",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "SMB Create Remote File Admin Share": 3
+  }
+ },
+ {
+  "name": "Credential Access/sysmon17_18_kekeo_tsssp_default_np.evtx",
+  "folder": "Credential Access",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/sysmon_10_11_lsass_memdump.evtx",
+  "folder": "Credential Access",
+  "events": 4,
+  "tactics": [
+   "credential-access",
+   "defense-impairment"
+  ],
+  "alerts": {
+   "LSASS Process Memory Dump Files": 2,
+   "LSASS Memory Access by Tool With Dump Keyword In Name": 1,
+   "Potential Credential Dumping Activity Via LSASS": 2,
+   "Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs": 1,
+   "LSASS Process Memory Dump Creation Via Taskmgr.EXE": 1
+  }
+ },
+ {
+  "name": "Credential Access/sysmon_10_11_outlfank_dumpert_and_andrewspecial_memdump.evtx",
+  "folder": "Credential Access",
+  "events": 15,
+  "tactics": [
+   "credential-access",
+   "defense-impairment"
+  ],
+  "alerts": {
+   "HackTool - Dumpert Process Dumper Execution": 1,
+   "LSASS Memory Access by Tool With Dump Keyword In Name": 2,
+   "Potential Credential Dumping Activity Via LSASS": 8,
+   "HackTool - Dumpert Process Dumper Default File": 3,
+   "Suspicious Process Access to LSASS with Dbgcore/Dbghelp DLLs": 2,
+   "LSASS Process Memory Dump Files": 1
+  }
+ },
+ {
+  "name": "Credential Access/sysmon_10_1_memdump_comsvcs_minidump.evtx",
+  "folder": "Credential Access",
+  "events": 6,
+  "tactics": [
+   "credential-access",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Process Memory Dump Via Comsvcs.DLL": 1,
+   "Potentially Suspicious Rundll32 Activity": 1,
+   "WmiPrvSE Spawned A Process": 1,
+   "Suspicious WmiPrvSE Child Process": 1,
+   "Uncommon Process Access Rights For Target Image": 1
+  }
+ },
+ {
+  "name": "Credential Access/sysmon_10_lsass_mimikatz_sekurlsa_logonpasswords.evtx",
+  "folder": "Credential Access",
+  "events": 1,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "HackTool - Generic Process Access": 1
+  }
+ },
+ {
+  "name": "Credential Access/sysmon_13_keylogger_directx.evtx",
+  "folder": "Credential Access",
+  "events": 6,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Credential Access/sysmon_2x10_lsass_with_different_pid_RtlCreateProcessReflection.evtx",
+  "folder": "Credential Access",
+  "events": 3,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "LSASS Memory Access by Tool With Dump Keyword In Name": 3,
+   "Potential Credential Dumping Activity Via LSASS": 3
+  }
+ },
+ {
+  "name": "Credential Access/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx",
+  "folder": "Credential Access",
+  "events": 2,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Potential Credential Dumping Activity Via LSASS": 1
+  }
+ },
+ {
+  "name": "Credential Access/sysmon_rdrleakdiag_lsass_dump.evtx",
+  "folder": "Credential Access",
+  "events": 4,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Process Memory Dump via RdrLeakDiag.EXE": 1,
+   "Potential Credential Dumping Via LSASS Process Clone": 1
+  }
+ },
+ {
+  "name": "Credential Access/tutto_malseclogon.evtx",
+  "folder": "Credential Access",
+  "events": 15,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Successful Overpass the Hash Attempt": 1,
+   "Pass the Hash Activity 2": 1,
+   "Outgoing Logon with New Credentials": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_104_system_log_cleared.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Important Windows Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_1102_security_log_cleared.evtx",
+  "folder": "Defense Evasion",
+  "events": 112,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_BYOV_Zam64_CA_Memdump_sysmon_7_10.evtx",
+  "folder": "Defense Evasion",
+  "events": 6,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "LSASS Memory Access by Tool With Dump Keyword In Name": 1,
+   "Potential Credential Dumping Activity Via LSASS": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_EventLog_Service_Crashed.evtx",
+  "folder": "Defense Evasion",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/DE_Fake_ComputerAccount_4720.evtx",
+  "folder": "Defense Evasion",
+  "events": 2,
+  "tactics": [
+   "persistence",
+   "stealth"
+  ],
+  "alerts": {
+   "Hidden Local User Creation": 2,
+   "New or Renamed User Account with '$' Character": 2,
+   "Local User Creation": 2
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_KernelDebug_and_TestSigning_ON_Security_4826.evtx",
+  "folder": "Defense Evasion",
+  "events": 6,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/DE_Powershell_CLM_Disabled_Sysmon_12.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/DE_ProcessHerpaderping_Sysmon_11_10_1_7.evtx",
+  "folder": "Defense Evasion",
+  "events": 4,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Suspicious File Characteristics Due to Missing Fields": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_UAC_Disabled_Sysmon_12_13.evtx",
+  "folder": "Defense Evasion",
+  "events": 3,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "UAC Disabled": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_WinEventLogSvc_Crash_System_7036.evtx",
+  "folder": "Defense Evasion",
+  "events": 6,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/DE_remote_eventlog_svc_crash_byt3bl33d3r_sysmon_17_1_3.evtx",
+  "folder": "Defense Evasion",
+  "events": 11,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/DE_renamed_psexec_service_sysmon_17_18.evtx",
+  "folder": "Defense Evasion",
+  "events": 11,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/DE_suspicious_remote_eventlog_svc_access_5145.evtx",
+  "folder": "Defense Evasion",
+  "events": 8,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/DE_xp_cmdshell_enabled_MSSQL_EID_15457.evtx",
+  "folder": "Defense Evasion",
+  "events": 4,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "MSSQL XPCmdshell Option Change": 2
+  }
+ },
+ {
+  "name": "Defense Evasion/DSE_bypass_BYOV_TDL_dummydriver_sysmon_6_7_13.evtx",
+  "folder": "Defense Evasion",
+  "events": 8,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Vulnerable Driver Load": 1,
+   "Vulnerable Driver Load By Name": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/Sysmon 7  Update Session Orchestrator Dll Hijack.evtx",
+  "folder": "Defense Evasion",
+  "events": 64,
+  "tactics": [
+   "command-and-control",
+   "discovery",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Unsigned DLL Loaded by Windows Utility": 18,
+   "PUA - Netcat Suspicious Execution": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/Sysmon 7 dllhijack_cdpsshims_CDPSvc.evtx",
+  "folder": "Defense Evasion",
+  "events": 13,
+  "tactics": [
+   "command-and-control",
+   "discovery",
+   "execution",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Stop Windows Service Via Sc.EXE": 1,
+   "Start Windows Service Via Net.EXE": 2,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1,
+   "PUA - Netcat Suspicious Execution": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/Sysmon_10_Evasion_Suspicious_NtOpenProcess_CallTrace.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Uncommon Process Access Rights For Target Image": 1,
+   "Potential Direct Syscall of NtOpenProcess": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/Sysmon_12_DE_AntiForensics_MRU_DeleteKey.evtx",
+  "folder": "Defense Evasion",
+  "events": 3,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "RunMRU Registry Key Deletion - Registry": 3
+  }
+ },
+ {
+  "name": "Defense Evasion/Win_4985_T1186_Process_Doppelganging.evtx",
+  "folder": "Defense Evasion",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/apt10_jjs_sideloading_prochollowing_persist_as_service_sysmon_1_7_8_13.evtx",
+  "folder": "Defense Evasion",
+  "events": 11,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential JLI.dll Side-Loading": 2,
+   "Windows Processes Suspicious Parent Directory": 1,
+   "Svchost Execution Without CLI Flags": 1,
+   "Uncommon Svchost Command Line Parameter": 1,
+   "Uncommon Svchost Parent Process": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/de_PsScriptBlockLogging_disabled_sysmon12_13.evtx",
+  "folder": "Defense Evasion",
+  "events": 2,
+  "tactics": [
+   "defense-impairment",
+   "persistence",
+   "stealth"
+  ],
+  "alerts": {
+   "PowerShell Logging Disabled Via Registry Key Tampering": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/de_hiding_files_via_attrib_cmdlet.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Hiding Files with Attrib.exe": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/de_portforward_netsh_rdp_sysmon_13_1.evtx",
+  "folder": "Defense Evasion",
+  "events": 3,
+  "tactics": [
+   "command-and-control",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "New Port Forwarding Rule Added Via Netsh.EXE": 1,
+   "RDP Port Forwarding Rule Added Via Netsh.EXE": 1,
+   "New PortProxy Registry Entry Added": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/de_powershell_execpolicy_changed_sysmon_13.evtx",
+  "folder": "Defense Evasion",
+  "events": 5,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/de_sysmon_13_VBA_Security_AccessVBOM.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [
+   "defense-impairment",
+   "persistence"
+  ],
+  "alerts": {
+   "Trust Access Disable For VBApplications": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/de_unmanagedpowershell_psinject_sysmon_7_8_10.evtx",
+  "folder": "Defense Evasion",
+  "events": 84,
+  "tactics": [
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Remote Thread Creation In Uncommon Target Image": 82,
+   "PowerShell Core DLL Loaded By Non PowerShell Process": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/evasion_codeinj_odzhan_conhost_sysmon_10_1.evtx",
+  "folder": "Defense Evasion",
+  "events": 4,
+  "tactics": [
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Uncommon Child Process Of Conhost.EXE": 1,
+   "Uncommon Process Access Rights For Target Image": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/evasion_codeinj_odzhan_spoolsv_sysmon_10_1.evtx",
+  "folder": "Defense Evasion",
+  "events": 4,
+  "tactics": [
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Uncommon Process Access Rights For Target Image": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/faxhell_sysmon_7_1_18_3_bindshell_dllhijack.evtx",
+  "folder": "Defense Evasion",
+  "events": 10,
+  "tactics": [
+   "discovery",
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Fax Service DLL Search Order Hijack": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/meterpreter_migrate_to_explorer_sysmon_8.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/process_suspend_sysmon_10_ga_800.evtx",
+  "folder": "Defense Evasion",
+  "events": 1,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "HackTool - Generic Process Access": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/sideloading_wwlib_sysmon_7_1_11.evtx",
+  "folder": "Defense Evasion",
+  "events": 7,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential WWlib.DLL Sideloading": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/sysmon_10_1_ppid_spoofing.evtx",
+  "folder": "Defense Evasion",
+  "events": 5,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Defense Evasion/sysmon_13_rdp_settings_tampering.evtx",
+  "folder": "Defense Evasion",
+  "events": 20,
+  "tactics": [
+   "defense-impairment",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "ServiceDll Hijack": 1,
+   "RDP Sensitive Settings Changed": 1,
+   "RDP Sensitive Settings Changed to Zero": 1,
+   "New Firewall Rule Added Via Netsh.EXE": 1,
+   "RDP Connection Allowed Via Netsh.EXE": 1,
+   "Default RDP Port Changed to Non Standard Port": 1
+  }
+ },
+ {
+  "name": "Defense Evasion/sysmon_2_11_evasion_timestomp_MACE.evtx",
+  "folder": "Defense Evasion",
+  "events": 2,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Startup Folder File Write": 1,
+   "Suspicious Startup Folder Persistence": 1
+  }
+ },
+ {
+  "name": "Discovery/4799_remote_local_groups_enumeration.evtx",
+  "folder": "Discovery",
+  "events": 5,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Discovery/Discovery_Remote_System_NamedPipes_Sysmon_18.evtx",
+  "folder": "Discovery",
+  "events": 20,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Discovery/dicovery_4661_net_group_domain_admins_target.evtx",
+  "folder": "Discovery",
+  "events": 63,
+  "tactics": [
+   "defense-impairment",
+   "discovery"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "AD Privileged Users or Groups Reconnaissance": 6,
+   "Reconnaissance Activity": 6,
+   "Password Policy Enumerated": 8
+  }
+ },
+ {
+  "name": "Discovery/discovery_UEFI_Settings_rweverything_sysmon_6.evtx",
+  "folder": "Discovery",
+  "events": 1,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Vulnerable Driver Load": 1,
+   "Vulnerable Driver Load By Name": 1
+  }
+ },
+ {
+  "name": "Discovery/discovery_bloodhound.evtx",
+  "folder": "Discovery",
+  "events": 10,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Discovery/discovery_enum_shares_target_sysmon_3_18.evtx",
+  "folder": "Discovery",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Discovery/discovery_local_user_or_group_windows_security_4799_4798.evtx",
+  "folder": "Discovery",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Discovery/discovery_meterpreter_ps_cmd_process_listing_sysmon_10.evtx",
+  "folder": "Discovery",
+  "events": 52,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Discovery/discovery_psloggedon.evtx",
+  "folder": "Discovery",
+  "events": 4,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Discovery/discovery_sysmon_18_Invoke_UserHunter_NetSessionEnum_DC-srvsvc.evtx",
+  "folder": "Discovery",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Discovery/discovery_sysmon_3_Invoke_UserHunter_SourceMachine.evtx",
+  "folder": "Discovery",
+  "events": 9,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/Exec_sysmon_meterpreter_reversetcp_msipackage.evtx",
+  "folder": "Execution",
+  "events": 8,
+  "tactics": [
+   "discovery",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Always Install Elevated MSI Spawned Cmd And Powershell": 1,
+   "Local Accounts Discovery": 1
+  }
+ },
+ {
+  "name": "Execution/Exec_via_cpl_Application_Experience_EventID_17_ControlPanelApplet.evtx",
+  "folder": "Execution",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/Sysmon_Exec_CompiledHTML.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "HH.EXE Execution": 1,
+   "HTML Help HH.EXE Suspicious Child Process": 1,
+   "Wscript Shell Run In CommandLine": 1,
+   "Mshtml.DLL RunHTMLApplication Suspicious Usage": 1,
+   "Suspicious Copy From or To System Directory": 1,
+   "LOL-Binary Copied From System Directory": 1,
+   "Usage Of Web Request Commands And Cmdlets": 1
+  }
+ },
+ {
+  "name": "Execution/Sysmon_meterpreter_ReflectivePEInjection_to_notepad_.evtx",
+  "folder": "Execution",
+  "events": 13,
+  "tactics": [
+   "execution",
+   "lateral-movement",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Remote Thread Creation In Uncommon Target Image": 9,
+   "Rundll32 Execution With Uncommon DLL Extension": 1,
+   "Rundll32 Execution Without Parameters": 1,
+   "Bad Opsec Defaults Sacrificial Processes With Improper Arguments": 1,
+   "Suspicious Process Parents": 1
+  }
+ },
+ {
+  "name": "Execution/evasion_execution_imageload_wuauclt_lolbas.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/exec_driveby_cve-2018-15982_sysmon_1_10.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/exec_msxsl_xsl_sysmon_1_7.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Msxsl.EXE Execution": 1
+  }
+ },
+ {
+  "name": "Execution/exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+  "folder": "Execution",
+  "events": 8,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Wscript Shell Run In CommandLine": 2,
+   "Mshtml.DLL RunHTMLApplication Suspicious Usage": 2,
+   "Rundll32 Execution With Uncommon DLL Extension": 1,
+   "Remotely Hosted HTA File Executed Via Mshta.EXE": 1,
+   "MSHTA Execution with Suspicious File Extensions": 1,
+   "Windows Shell/Scripting Processes Spawning Suspicious Programs": 2,
+   "Scheduled Task Creation Via Schtasks.EXE": 1,
+   "Suspicious Command Patterns In Scheduled Task Creation": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_11_lolbin_rundll32_openurl_FileProtocolHandler.evtx",
+  "folder": "Execution",
+  "events": 11,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Potentially Suspicious Rundll32 Activity": 5,
+   "Suspicious Mshta.EXE Execution Patterns": 1,
+   "Windows Shell/Scripting Processes Spawning Suspicious Programs": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_11_lolbin_rundll32_shdocvw_openurl.evtx",
+  "folder": "Execution",
+  "events": 6,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Potentially Suspicious Rundll32 Activity": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_11_lolbin_rundll32_zipfldr_RouteTheCall.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Potentially Suspicious Rundll32 Activity": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_7_jscript9_defense_evasion.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Potential Regsvr32 Commandline Flag Anomaly": 1,
+   "Potentially Suspicious Regsvr32 HTTP/FTP Pattern": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_ftp.evtx",
+  "folder": "Execution",
+  "events": 4,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential Arbitrary Command Execution Via FTP.EXE": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_lolbin_pcalua.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Use of Pcalua For Execution": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_lolbin_renamed_regsvr32_scrobj.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/exec_sysmon_1_lolbin_rundll32_advpack_RegisterOCX.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Potentially Suspicious Rundll32 Activity": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_1_rundll32_pcwutl_LaunchApplication.evtx",
+  "folder": "Execution",
+  "events": 1,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Code Execution via Pcwutl.dll": 1,
+   "Potentially Suspicious Rundll32 Activity": 1
+  }
+ },
+ {
+  "name": "Execution/exec_sysmon_lobin_regsvr32_sct.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Network Connection Initiated By Regsvr32.EXE": 1,
+   "Potential Regsvr32 Commandline Flag Anomaly": 1,
+   "Potentially Suspicious Regsvr32 HTTP/FTP Pattern": 1,
+   "Scripting/CommandLine Process Spawned Regsvr32": 1,
+   "Unusual Parent Process For Cmd.EXE": 1
+  }
+ },
+ {
+  "name": "Execution/exec_wmic_xsl_internet_sysmon_3_1_11.evtx",
+  "folder": "Execution",
+  "events": 8,
+  "tactics": [
+   "discovery",
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential Process Reconnaissance via Wmic.EXE": 1,
+   "Potential Remote SquiblyTwo Technique Execution": 1
+  }
+ },
+ {
+  "name": "Execution/execution_evasion_visual_studio_prebuild_event.evtx",
+  "folder": "Execution",
+  "events": 29,
+  "tactics": [
+   "defense-impairment",
+   "execution"
+  ],
+  "alerts": {
+   "Non Interactive PowerShell Process Spawned": 1,
+   "EVTX Created In Uncommon Location": 1
+  }
+ },
+ {
+  "name": "Execution/revshell_cmd_svchost_sysmon_1.evtx",
+  "folder": "Execution",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/rogue_msi_url_1040_1042.evtx",
+  "folder": "Execution",
+  "events": 351,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "MSI Installation From Web": 2
+  }
+ },
+ {
+  "name": "Execution/susp_explorer_exec.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Explorer Process Tree Break": 1,
+   "PowerShell Base64 Encoded IEX Cmdlet": 1,
+   "Base64 Encoded PowerShell Command Detected": 1,
+   "Script Interpreter Execution From Suspicious Folder": 1
+  }
+ },
+ {
+  "name": "Execution/susp_explorer_exec_root_cmdline_@rimpq_@CyberRaiju.evtx",
+  "folder": "Execution",
+  "events": 10,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Explorer Process Tree Break": 2
+  }
+ },
+ {
+  "name": "Execution/sysmon_11_1_lolbas_downldr_desktopimgdownldr.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "command-and-control"
+  ],
+  "alerts": {
+   "Suspicious Desktopimgdownldr Command": 2,
+   "Suspicious Desktopimgdownldr Target File": 1
+  }
+ },
+ {
+  "name": "Execution/sysmon_1_11_rundll32_cpl_ostap.evtx",
+  "folder": "Execution",
+  "events": 5,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Script Interpreter Execution From Suspicious Folder": 1,
+   "Cscript/Wscript Uncommon Script Extension Execution": 1
+  }
+ },
+ {
+  "name": "Execution/sysmon_exec_from_vss_persistence.evtx",
+  "folder": "Execution",
+  "events": 17,
+  "tactics": [
+   "credential-access",
+   "discovery",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Suspicious Process Parents": 7,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1,
+   "Group Membership Reconnaissance Via Whoami.EXE": 1,
+   "Service Reconnaissance Via Wmic.EXE": 2,
+   "Shadow Copies Creation Using Operating Systems Utilities": 2,
+   "Sensitive File Access Via Volume Shadow Copy Backup": 4,
+   "Suspicious Process Created Via Wmic.EXE": 2,
+   "Process Creation Attempt via Wmic.EXE": 1
+  }
+ },
+ {
+  "name": "Execution/sysmon_lolbas_rundll32_zipfldr_routethecall_shell.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Rundll32 Spawned Via Explorer.EXE": 1,
+   "Potentially Suspicious Rundll32 Activity": 1,
+   "PowerShell Base64 Encoded IEX Cmdlet": 1,
+   "Base64 Encoded PowerShell Command Detected": 1,
+   "Script Interpreter Execution From Suspicious Folder": 1
+  }
+ },
+ {
+  "name": "Execution/sysmon_lolbin_bohops_vshadow_exec.evtx",
+  "folder": "Execution",
+  "events": 6,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Proxy Execution via Vshadow": 2
+  }
+ },
+ {
+  "name": "Execution/sysmon_mshta_sharpshooter_stageless_meterpreter.evtx",
+  "folder": "Execution",
+  "events": 3,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Script Interpreter Execution From Suspicious Folder": 1,
+   "Potential Dropper Script Execution Via WScript/CScript/MSHTA": 1
+  }
+ },
+ {
+  "name": "Execution/sysmon_vbs_sharpshooter_stageless_meterpreter.evtx",
+  "folder": "Execution",
+  "events": 5,
+  "tactics": [
+   "command-and-control",
+   "execution"
+  ],
+  "alerts": {
+   "Script Interpreter Execution From Suspicious Folder": 1,
+   "Potential Dropper Script Execution Via WScript/CScript/MSHTA": 1,
+   "Local Network Connection Initiated By Script Interpreter": 1
+  }
+ },
+ {
+  "name": "Execution/sysmon_zipexec.evtx",
+  "folder": "Execution",
+  "events": 8,
+  "tactics": [
+   "credential-access",
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "New Generic Credentials Added Via Cmdkey.EXE": 1,
+   "Suspicious ZipExec Execution": 2,
+   "Potential Defense Evasion Via Binary Rename": 1
+  }
+ },
+ {
+  "name": "Execution/temp_scheduled_task_4698_4699.evtx",
+  "folder": "Execution",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Execution/windows_bits_4_59_60_lolbas desktopimgdownldr.evtx",
+  "folder": "Execution",
+  "events": 5,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/DFIR_RDP_Client_TimeZone_RdpCoreTs_104_example.evtx",
+  "folder": "Lateral Movement",
+  "events": 21,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/ImpersonateUser-via local Pass The Hash Sysmon and Security.evtx",
+  "folder": "Lateral Movement",
+  "events": 14,
+  "tactics": [
+   "execution",
+   "lateral-movement",
+   "stealth"
+  ],
+  "alerts": {
+   "Non Interactive PowerShell Process Spawned": 1,
+   "First Time Seen Remote Named Pipe": 1,
+   "Windows Processes Suspicious Parent Directory": 2,
+   "Uncommon Svchost Parent Process": 2
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_4624_mimikatz_sekurlsa_pth_source_machine.evtx",
+  "folder": "Lateral Movement",
+  "events": 6,
+  "tactics": [
+   "defense-impairment",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Successful Overpass the Hash Attempt": 1,
+   "Pass the Hash Activity 2": 1,
+   "Outgoing Logon with New Credentials": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_5145_Remote_FileCopy.evtx",
+  "folder": "Lateral Movement",
+  "events": 869,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_DCOM_MSHTA_LethalHTA_Sysmon_3_1.evtx",
+  "folder": "Lateral Movement",
+  "events": 2,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "Potential LethalHTA Technique Execution": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_ImageLoad_NFSH_Sysmon_7.evtx",
+  "folder": "Lateral Movement",
+  "events": 2,
+  "tactics": [
+   "credential-access"
+  ],
+  "alerts": {
+   "Unsigned Image Loaded Into LSASS Process": 2
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_NewShare_Added_Sysmon_12_13.evtx",
+  "folder": "Lateral Movement",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_PowershellRemoting_sysmon_1_wsmprovhost.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [
+   "discovery",
+   "execution",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Suspicious Execution of Hostname": 1,
+   "Remote PowerShell Session Host Process (WinRM)": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_REMCOM_5145_TargetHost.evtx",
+  "folder": "Lateral Movement",
+  "events": 30,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_Remote_Service01_5145_svcctl.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_Remote_Service02_7045.evtx",
+  "folder": "Lateral Movement",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_ScheduledTask_ATSVC_target_host.evtx",
+  "folder": "Lateral Movement",
+  "events": 34,
+  "tactics": [
+   "defense-impairment",
+   "discovery"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Password Policy Enumerated": 2,
+   "AD Privileged Users or Groups Reconnaissance": 1,
+   "Reconnaissance Activity": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_WMIC_4648_rpcss.evtx",
+  "folder": "Lateral Movement",
+  "events": 5,
+  "tactics": [
+   "defense-impairment",
+   "lateral-movement",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Suspicious Remote Logon with Explicit Credentials": 2
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_WMI_4624_4688_TargetHost.evtx",
+  "folder": "Lateral Movement",
+  "events": 8,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_add_new_namedpipe_tp_nullsession_registry_turla_like_ttp.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_dcom_shwnd_shbrwnd_mmc20_failed_traces_system_10016.evtx",
+  "folder": "Lateral Movement",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_impacket_docmexec_mmc_sysmon_01.evtx",
+  "folder": "Lateral Movement",
+  "events": 9,
+  "tactics": [
+   "discovery",
+   "execution",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "MMC20 Lateral Movement": 1,
+   "HackTool - Potential Impacket Lateral Movement Activity": 3,
+   "MMC Spawning Windows Shell": 3,
+   "Suspicious Redirection to Local Admin Share": 3,
+   "Whoami.EXE Execution With Output Option": 1,
+   "Local Accounts Discovery": 1,
+   "Enumerate All Information With Whoami.EXE": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_regsvc_DirectoryServiceExtPt_Lsass_NTDS_AdamXpn.evtx",
+  "folder": "Lateral Movement",
+  "events": 6,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "DLL Load via LSASS": 2
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_renamed_psexecsvc_5145.evtx",
+  "folder": "Lateral Movement",
+  "events": 22,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "First Time Seen Remote Named Pipe": 4,
+   "Suspicious PsExec Execution": 3
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_sysmon_1_12_13_3_tsclient_SharpRdp.evtx",
+  "folder": "Lateral Movement",
+  "events": 9,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "RunMRU Registry Key Deletion - Registry": 4
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_sysmon_3_12_13_1_SharpRDP.evtx",
+  "folder": "Lateral Movement",
+  "events": 38,
+  "tactics": [
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "RunMRU Registry Key Deletion - Registry": 17,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_sysmon_3_DCOM_ShellBrowserWindow_ShellWindows.evtx",
+  "folder": "Lateral Movement",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_sysmon_psexec_smb_meterpreter.evtx",
+  "folder": "Lateral Movement",
+  "events": 10,
+  "tactics": [
+   "command-and-control",
+   "credential-access",
+   "execution",
+   "lateral-movement",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential CobaltStrike Service Installations - Registry": 1,
+   "PowerShell as a Service in Registry": 1,
+   "Cmd Launched with Hidden Start Flags to Suspicious Targets": 1,
+   "Gzip Archive Decode Via PowerShell": 3,
+   "Base64 Encoded PowerShell Command Detected": 3,
+   "Suspicious FromBase64String Usage On Gzip Archive - Process Creation": 3,
+   "Suspicious PowerShell Invocations - Specific - ProcessCreation": 3,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1,
+   "Suspicious SYSTEM User Process Creation": 3,
+   "Potential PowerShell Command Line Obfuscation": 2,
+   "Non Interactive PowerShell Process Spawned": 2
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_sysmon_remote_task_src_powershell.evtx",
+  "folder": "Lateral Movement",
+  "events": 3,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_tsclient_startup_folder.evtx",
+  "folder": "Lateral Movement",
+  "events": 4,
+  "tactics": [
+   "command-and-control",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Startup Folder File Write": 1,
+   "Hijack Legit RDP Session to Move Laterally": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_typical_IIS_webshell_sysmon_1_10_traces.evtx",
+  "folder": "Lateral Movement",
+  "events": 4,
+  "tactics": [
+   "discovery",
+   "persistence"
+  ],
+  "alerts": {
+   "Suspicious Process By Web Server Process": 1,
+   "Local Accounts Discovery": 2
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_winrm_exec_sysmon_1_winrshost.evtx",
+  "folder": "Lateral Movement",
+  "events": 3,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Potential Lateral Movement via Windows Remote Shell": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_winrm_target_wrmlogs_91_wsmanShellStarted_poorLog.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/LM_wmi_PoisonHandler_Mr-Un1k0d3r_sysmon_1_13.evtx",
+  "folder": "Lateral Movement",
+  "events": 15,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Potentially Suspicious Rundll32 Activity": 2,
+   "WmiPrvSE Spawned A Process": 4,
+   "Suspicious WmiPrvSE Child Process": 2,
+   "Explorer Process Tree Break": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_wmiexec_impacket_sysmon_whoami.evtx",
+  "folder": "Lateral Movement",
+  "events": 7,
+  "tactics": [
+   "discovery",
+   "execution",
+   "lateral-movement",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - CrackMapExec Execution Patterns": 3,
+   "HackTool - Potential Impacket Lateral Movement Activity": 3,
+   "Suspicious Redirection to Local Admin Share": 3,
+   "WmiPrvSE Spawned A Process": 3,
+   "Whoami.EXE Execution With Output Option": 1,
+   "Local Accounts Discovery": 1,
+   "Enumerate All Information With Whoami.EXE": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/LM_xp_cmdshell_MSSQL_Events.evtx",
+  "folder": "Lateral Movement",
+  "events": 21,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "MSSQL XPCmdshell Option Change": 2,
+   "MSSQL XPCmdshell Suspicious Execution": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/MSSQL_15281_xp_cmdshell_exec_failed_attempt.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/RemotePowerShell_MS_Windows-Remote_Management_EventID_169.evtx",
+  "folder": "Lateral Movement",
+  "events": 6,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/dfir_rdpsharp_target_RdpCoreTs_168_68_131.evtx",
+  "folder": "Lateral Movement",
+  "events": 40,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/lateral_movement_startup_3_11.evtx",
+  "folder": "Lateral Movement",
+  "events": 2,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Startup Folder File Write": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/lm_remote_registry_sysmon_1_13_3.evtx",
+  "folder": "Lateral Movement",
+  "events": 4,
+  "tactics": [
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Windows Processes Suspicious Parent Directory": 1,
+   "Uncommon Svchost Parent Process": 1,
+   "CurrentVersion Autorun Keys Modification": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/lm_sysmon_18_remshell_over_namedpipe.evtx",
+  "folder": "Lateral Movement",
+  "events": 7,
+  "tactics": [
+   "discovery",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Malicious Named Pipe Created": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Local Accounts Discovery": 1,
+   "Enumerate All Information With Whoami.EXE": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/net_share_drive_5142.evtx",
+  "folder": "Lateral Movement",
+  "events": 2,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/powercat_revShell_sysmon_1_3.evtx",
+  "folder": "Lateral Movement",
+  "events": 9,
+  "tactics": [
+   "discovery"
+  ],
+  "alerts": {
+   "Local Accounts Discovery": 1,
+   "Suspicious Execution of Systeminfo": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/remote task update 4624 4702 same logonid.evtx",
+  "folder": "Lateral Movement",
+  "events": 8,
+  "tactics": [
+   "defense-impairment",
+   "execution",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Suspicious Scheduled Task Update": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/remote_file_copy_system_proc_file_write_sysmon_11.evtx",
+  "folder": "Lateral Movement",
+  "events": 2,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "PsExec Service File Creation": 1,
+   "PsExec Service Execution": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/sharprdp_sysmon_7_mstscax.dll.evtx",
+  "folder": "Lateral Movement",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/smb_bi_auth_conn_spoolsample.evtx",
+  "folder": "Lateral Movement",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Lateral Movement/smbmap_upload_exec_sysmon.evtx",
+  "folder": "Lateral Movement",
+  "events": 27,
+  "tactics": [
+   "execution",
+   "lateral-movement",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - CrackMapExec Execution Patterns": 3,
+   "HackTool - Potential Impacket Lateral Movement Activity": 3,
+   "WmiPrvSE Spawned A Process": 3,
+   "Rundll32 UNC Path Execution": 1,
+   "Suspicious WmiPrvSE Child Process": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/spoolsample_5145.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "DCERPC SMB Spoolss Named Pipe": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/sysmon_1_exec_via_sql_xpcmdshell.evtx",
+  "folder": "Lateral Movement",
+  "events": 1,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Suspicious Child Process Of SQL Server": 1
+  }
+ },
+ {
+  "name": "Lateral Movement/wmi_remote_registry_sysmon.evtx",
+  "folder": "Lateral Movement",
+  "events": 13,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "CurrentVersion Autorun Keys Modification": 1
+  }
+ },
+ {
+  "name": "Persistence/DACL_DCSync_Right_Powerview_ Add-DomainObjectAcl.evtx",
+  "folder": "Persistence",
+  "events": 28,
+  "tactics": [
+   "defense-impairment",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Powerview Add-DomainObjectAcl DCSync AD Extend Right": 18
+  }
+ },
+ {
+  "name": "Persistence/Network_Service_Guest_added_to_admins_4732.evtx",
+  "folder": "Persistence",
+  "events": 2,
+  "tactics": [
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "User Added to Local Administrator Group": 2
+  }
+ },
+ {
+  "name": "Persistence/Persistence_Shime_Microsoft-Windows-Application-Experience_Program-Telemetry_500.evtx",
+  "folder": "Persistence",
+  "events": 7,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Persistence/Persistence_Winsock_Catalog Change EventId_1.evtx",
+  "folder": "Persistence",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Persistence/evasion_persis_hidden_run_keyvalue_sysmon_13.evtx",
+  "folder": "Persistence",
+  "events": 1,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "CurrentVersion Autorun Keys Modification": 1
+  }
+ },
+ {
+  "name": "Persistence/persist_bitsadmin_Microsoft-Windows-Bits-Client-Operational.evtx",
+  "folder": "Persistence",
+  "events": 6,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Persistence/persist_firefox_comhijack_sysmon_11_13_7_1.evtx",
+  "folder": "Persistence",
+  "events": 19,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Suspicious File Characteristics Due to Missing Fields": 1
+  }
+ },
+ {
+  "name": "Persistence/persist_turla_outlook_backdoor_comhijack.evtx",
+  "folder": "Persistence",
+  "events": 3,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Potential COM Object Hijacking Via TreatAs Subkey - Registry": 1
+  }
+ },
+ {
+  "name": "Persistence/persist_valid_account_guest_rid_hijack.evtx",
+  "folder": "Persistence",
+  "events": 4,
+  "tactics": [],
+  "alerts": {
+   "PUA - Sysinternal Tool Execution - Registry": 1,
+   "PUA - Sysinternals Tools Execution - Registry": 1
+  }
+ },
+ {
+  "name": "Persistence/persistence_SilentProcessExit_ImageHijack_sysmon_13_1.evtx",
+  "folder": "Persistence",
+  "events": 13,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "CurrentVersion NT Autorun Keys Modification": 1,
+   "Potential Persistence Via GlobalFlags": 3
+  }
+ },
+ {
+  "name": "Persistence/persistence_accessibility_features_osk_sysmon1.evtx",
+  "folder": "Persistence",
+  "events": 3,
+  "tactics": [
+   "discovery",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1,
+   "Whoami.EXE Execution Anomaly": 1
+  }
+ },
+ {
+  "name": "Persistence/persistence_hidden_local_account_sysmon.evtx",
+  "folder": "Persistence",
+  "events": 1,
+  "tactics": [
+   "persistence"
+  ],
+  "alerts": {
+   "Creation of a Local Hidden User Account by Registry": 1
+  }
+ },
+ {
+  "name": "Persistence/persistence_pendingGPO_sysmon_13.evtx",
+  "folder": "Persistence",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Persistence/persistence_security_dcshadow_4742.evtx",
+  "folder": "Persistence",
+  "events": 10,
+  "tactics": [
+   "credential-access",
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Possible DC Shadow Attack": 2,
+   "Active Directory Replication from Non Machine Account - DcSync Indicator": 1
+  }
+ },
+ {
+  "name": "Persistence/persistence_startup_UserShellStartup_Folder_Changed_sysmon_13.evtx",
+  "folder": "Persistence",
+  "events": 1,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Modify User Shell Folders Startup Value": 1
+  }
+ },
+ {
+  "name": "Persistence/persistence_sysmon_11_13_1_shime_appfix.evtx",
+  "folder": "Persistence",
+  "events": 237,
+  "tactics": [
+   "credential-access",
+   "discovery",
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Suspicious SYSTEM User Process Creation": 22,
+   "Gpscript Execution": 4,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 4,
+   "PsExec Service Execution": 2,
+   "Potential Shim Database Persistence via Sdbinst.EXE": 11,
+   "Potential Persistence Via Shim Database Modification": 30,
+   "New Custom Shim Database Created": 6,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1,
+   "Whoami.EXE Execution Anomaly": 1,
+   "Registry Modification to Hidden File Extension": 2
+  }
+ },
+ {
+  "name": "Persistence/sysmon_13_1_persistence_via_winlogon_shell.evtx",
+  "folder": "Persistence",
+  "events": 25,
+  "tactics": [
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "CurrentVersion NT Autorun Keys Modification": 1,
+   "Suspicious Userinit Child Process": 1,
+   "Uncommon Userinit Child Process": 1
+  }
+ },
+ {
+  "name": "Persistence/sysmon_1_persist_bitsjob_SetNotifyCmdLine.evtx",
+  "folder": "Persistence",
+  "events": 6,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential Regsvr32 Commandline Flag Anomaly": 1,
+   "Potentially Suspicious Regsvr32 HTTP/FTP Pattern": 1,
+   "Network Connection Initiated By Regsvr32.EXE": 1
+  }
+ },
+ {
+  "name": "Persistence/sysmon_1_smss_child_proc_bootexecute_setupexecute.evtx",
+  "folder": "Persistence",
+  "events": 1,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1
+  }
+ },
+ {
+  "name": "Persistence/sysmon_20_21_1_CommandLineEventConsumer.evtx",
+  "folder": "Persistence",
+  "events": 17,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "WMI Event Subscription": 6
+  }
+ },
+ {
+  "name": "Persistence/sysmon_local_account_creation_and_added_admingroup_12_13.evtx",
+  "folder": "Persistence",
+  "events": 17,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Persistence/wmighost_sysmon_20_21_1.evtx",
+  "folder": "Persistence",
+  "events": 4,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "WMI Event Subscription": 2,
+   "Suspicious Scripting in a WMI Consumer": 1,
+   "WMI Persistence - Script Event Consumer": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/4624 LT3 AnonymousLogon Localhost - JuicyPotato.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "credential-access",
+   "defense-impairment",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "RottenPotato Like Attack Pattern": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/4765_sidhistory_add_t1178.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "discovery",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Password Policy Enumerated": 1,
+   "Addition of SID History to Active Directory Object": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/CVE-2020-0796_SMBV3Ghost_LocalPrivEsc_Sysmon_3_1_10.evtx",
+  "folder": "Privilege Escalation",
+  "events": 4,
+  "tactics": [
+   "defense-impairment",
+   "execution",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - CobaltStrike BOF Injection Pattern": 1,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/EfsPotato_sysmon_17_18_privesc_seimpersonate_to_system.evtx",
+  "folder": "Privilege Escalation",
+  "events": 20,
+  "tactics": [
+   "discovery",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - EfsPotato Named Pipe Creation": 2,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1,
+   "Whoami.EXE Execution Anomaly": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Invoke_TokenDuplication_UAC_Bypass4624.evtx",
+  "folder": "Privilege Escalation",
+  "events": 1,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Successful Overpass the Hash Attempt": 1,
+   "Pass the Hash Activity 2": 1,
+   "Outgoing Logon with New Credentials": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/NTLM2SelfRelay-med0x2e-security_4624_4688.evtx",
+  "folder": "Privilege Escalation",
+  "events": 11,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/PrivEsc_CVE-2020-1313_Sysmon_13_UScheduler_Cmdline.evtx",
+  "folder": "Privilege Escalation",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Privilege Escalation/PrivEsc_Imperson_NetSvc_to_Sys_Decoder_Sysmon_1_17_18.evtx",
+  "folder": "Privilege Escalation",
+  "events": 13,
+  "tactics": [
+   "discovery",
+   "execution",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/PrivEsc_NetSvc_SessionToken_Retrival_via_localSMB_Auth_5145.evtx",
+  "folder": "Privilege Escalation",
+  "events": 1,
+  "tactics": [
+   "lateral-movement"
+  ],
+  "alerts": {
+   "First Time Seen Remote Named Pipe": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/PrivEsc_SeImpersonatePriv_enabled_back_for_upnp_localsvc_4698.evtx",
+  "folder": "Privilege Escalation",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Privilege Escalation/RogueWinRM.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "discovery",
+   "execution",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Runas_4624_4648_Webshell_CreateProcessAsUserA.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_13_1_UACBypass_SDCLTBypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 5,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Sdclt Child Processes": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_13_1_UAC_Bypass_EventVwrBypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 6,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Bypass UAC Using Event Viewer": 1,
+   "Potentially Suspicious Event Viewer Child Process": 1,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Suspicious Process Parents": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_22.evtx",
+  "folder": "Privilege Escalation",
+  "events": 19,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "UAC Bypass Using Consent and Comctl32 - Process": 2,
+   "Potential DLL Sideloading Via comctl32.dll": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_23.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "UAC Bypass Using PkgMgr and DISM": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_30.evtx",
+  "folder": "Privilege Escalation",
+  "events": 11,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Potential DLL Sideloading Of Non-Existent DLLs From System Folders": 2,
+   "Unusual Parent Process For Cmd.EXE": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_32.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "UAC Bypass Using Windows Media Player - File": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_33.evtx",
+  "folder": "Privilege Escalation",
+  "events": 9,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Bypass UAC Using DelegateExecute": 1,
+   "Shell Open Registry Keys Manipulation": 1,
+   "Bypass UAC via Fodhelper.exe": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_34.evtx",
+  "folder": "Privilege Escalation",
+  "events": 6,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Bypass UAC Using SilentCleanup Task": 1,
+   "UAC Bypass Using Disk Cleanup": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_36_FileCreate.evtx",
+  "folder": "Privilege Escalation",
+  "events": 13,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "UAC Bypass Using NTFS Reparse Point - Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_37_FileCreate.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "UAC Bypass Using NTFS Reparse Point - Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_38.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 2,
+   "UAC Bypass via Windows Firewall Snap-In Hijack": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_39.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "lateral-movement",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "UAC Bypass Using .NET Code Profiler on MMC": 1,
+   "MMC Spawning Windows Shell": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_41.evtx",
+  "folder": "Privilege Escalation",
+  "events": 4,
+  "tactics": [
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Unusual Parent Process For Cmd.EXE": 1,
+   "CMSTP UAC Bypass via COM Object Access": 1,
+   "UAC Bypass via ICMLuaUtil": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_43.evtx",
+  "folder": "Privilege Escalation",
+  "events": 5,
+  "tactics": [
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Unusual Parent Process For Cmd.EXE": 1,
+   "CMSTP UAC Bypass via COM Object Access": 1,
+   "UAC Bypass via ICMLuaUtil": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_45.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Shell Open Registry Keys Manipulation": 1,
+   "UAC Bypass Using ChangePK and SLUI": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_53.evtx",
+  "folder": "Privilege Escalation",
+  "events": 14,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Bypass UAC Using DelegateExecute": 1,
+   "Potential UAC Bypass Via Sdclt.EXE": 1,
+   "Sdclt Child Processes": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_54.evtx",
+  "folder": "Privilege Escalation",
+  "events": 10,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_56.evtx",
+  "folder": "Privilege Escalation",
+  "events": 15,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 1,
+   "Bypass UAC Using DelegateExecute": 1,
+   "UAC Bypass Via Wsreset": 2,
+   "UAC Bypass WSReset": 1,
+   "Bypass UAC via WSReset.exe": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_63.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "lateral-movement",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "MMC Spawning Windows Shell": 1,
+   "UAC Bypass via Windows Firewall Snap-In Hijack": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_UACME_64.evtx",
+  "folder": "Privilege Escalation",
+  "events": 530,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 2,
+   "UAC Bypass Using IEInstal - File": 1,
+   "UAC Bypass Using IEInstal - Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/Sysmon_uacme_58.evtx",
+  "folder": "Privilege Escalation",
+  "events": 6,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - UACMe Akagi Execution": 2,
+   "Bypass UAC Using SilentCleanup Task": 1,
+   "Suspicious Environment Variable Has Been Registered": 1,
+   "CMSTP UAC Bypass via COM Object Access": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/System_7045_namedpipe_privesc.evtx",
+  "folder": "Privilege Escalation",
+  "events": 1,
+  "tactics": [
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Meterpreter or Cobalt Strike Getsystem Service Installation - System": 1,
+   "Suspicious Service Installation": 1,
+   "Uncommon Service Installation Image Path": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/UACME_59_Sysmon.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "stealth"
+  ],
+  "alerts": {
+   "New Process Created Via Taskmgr.EXE": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/UACME_61_Changepk.evtx",
+  "folder": "Privilege Escalation",
+  "events": 2,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Privilege Escalation/eop_appcontainer_il_broker_filewrite.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Suspicious Program Names": 2,
+   "Windows Binaries Write Suspicious Extensions": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_KrbRelayUp_windows_4624.evtx",
+  "folder": "Privilege Escalation",
+  "events": 1,
+  "tactics": [
+   "credential-access",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Potential Privilege Escalation via Local Kerberos Relay over LDAP": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_registry_symlink_CVE-2020-1377.evtx",
+  "folder": "Privilege Escalation",
+  "events": 30,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Privilege Escalation/privesc_roguepotato_sysmon_17_18.evtx",
+  "folder": "Privilege Escalation",
+  "events": 6,
+  "tactics": [
+   "credential-access",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Hacktool Execution - Imphash": 1,
+   "HackTool - EfsPotato Named Pipe Creation": 2,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1,
+   "Windows Processes Suspicious Parent Directory": 1,
+   "Uncommon Svchost Parent Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_rotten_potato_from_webshell_metasploit_sysmon_1_8_3.evtx",
+  "folder": "Privilege Escalation",
+  "events": 13,
+  "tactics": [
+   "command-and-control",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Uncommon Process Access Rights For Target Image": 1,
+   "Network Connection Initiated Via Notepad.EXE": 7,
+   "Rare Remote Thread Creation By Uncommon Source Image": 1,
+   "Remote Thread Creation In Uncommon Target Image": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_seimpersonate_tosys_spoolsv_sysmon_17_18.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "discovery",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "HackTool - EfsPotato Named Pipe Creation": 2,
+   "Non Interactive PowerShell Process Spawned": 1,
+   "Elevated System Shell Spawned From Uncommon Parent Location": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_spoolfool_mahdihtm_sysmon_1_11_7_13.evtx",
+  "folder": "Privilege Escalation",
+  "events": 4,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Privilege Escalation/privesc_spoolsv_spl_file_write_sysmon11.evtx",
+  "folder": "Privilege Escalation",
+  "events": 37,
+  "tactics": [
+   "discovery",
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1,
+   "Directory Removal Via Rmdir": 1,
+   "Potentially Suspicious Execution From Parent Process In Public Folder": 4,
+   "Unusual Parent Process For Cmd.EXE": 1,
+   "Suspicious Child Process Of Wermgr.EXE": 1,
+   "Local Accounts Discovery": 1,
+   "Whoami.EXE Execution From Privileged Process": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_sysmon_cve_20201030_spooler.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Suspicious File Characteristics Due to Missing Fields": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privesc_unquoted_svc_sysmon_1_11.evtx",
+  "folder": "Privilege Escalation",
+  "events": 87,
+  "tactics": [
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Creation Exe for Service with Unquoted Path": 1,
+   "Windows Processes Suspicious Parent Directory": 1,
+   "Uncommon Svchost Parent Process": 1,
+   "Potential Defense Evasion Via Binary Rename": 1,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1,
+   "Potential Execution of Sysinternals Tools": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/privexchange_dirkjan.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Powerview Add-DomainObjectAcl DCSync AD Extend Right": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/samaccount_spoofing_CVE-2021-42287_CVE-2021-42278_DC_securitylogs.evtx",
+  "folder": "Privilege Escalation",
+  "events": 18,
+  "tactics": [
+   "defense-impairment"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Add or Remove Computer from DC": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/security_4624_4673_token_manip.evtx",
+  "folder": "Privilege Escalation",
+  "events": 14,
+  "tactics": [
+   "defense-impairment",
+   "lateral-movement"
+  ],
+  "alerts": {
+   "Security Eventlog Cleared": 1,
+   "Successful Overpass the Hash Attempt": 1,
+   "Pass the Hash Activity 2": 1,
+   "Outgoing Logon with New Credentials": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_11_1_15_WScriptBypassUAC.evtx",
+  "folder": "Privilege Escalation",
+  "events": 15,
+  "tactics": [
+   "execution",
+   "stealth"
+  ],
+  "alerts": {
+   "Cab File Extraction Via Wusa.EXE From Potentially Suspicious Paths": 8,
+   "Cmd Launched with Hidden Start Flags to Suspicious Targets": 1,
+   "Wscript Shell Run In CommandLine": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_11_1_7_uacbypass_cliconfg.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Cab File Extraction Via Wusa.EXE From Potentially Suspicious Paths": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_11_7_1_uacbypass_windirectory_mocking.evtx",
+  "folder": "Privilege Escalation",
+  "events": 10,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Suspicious File Characteristics Due to Missing Fields": 1,
+   "DLL Search Order Hijackig Via Additional Space in Path": 1,
+   "TrustedPath UAC Bypass Pattern": 2,
+   "Potential System DLL Sideloading From Non System Locations": 1,
+   "Trusted Path Bypass via Windows Directory Spoofing": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_13_1_12_11_perfmonUACBypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 5,
+  "tactics": [],
+  "alerts": {}
+ },
+ {
+  "name": "Privilege Escalation/sysmon_13_1_compmgmtlauncherUACBypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 4,
+  "tactics": [
+   "discovery",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Bypass UAC Using Event Viewer": 1,
+   "Local Accounts Discovery": 1,
+   "Security Privileges Enumeration Via Whoami.EXE": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_13_1_meterpreter_getsystem_NamedPipeImpersonation.evtx",
+  "folder": "Privilege Escalation",
+  "events": 4,
+  "tactics": [
+   "lateral-movement",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Potential Meterpreter/CobaltStrike Activity": 1,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1,
+   "Privilege Escalation via Named Pipe Impersonation": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_11_exec_as_system_via_schedtask.evtx",
+  "folder": "Privilege Escalation",
+  "events": 6,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Scheduled Task Creation Via Schtasks.EXE": 1,
+   "Schedule Task Creation From Env Variable Or Potentially Suspicious Path Via Schtasks.EXE": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_13_11_cmstp_ini_uacbypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 5,
+  "tactics": [
+   "execution",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Bypass UAC via CMSTP": 1,
+   "CMSTP App Paths Registry Key Modification": 1,
+   "Unusual Parent Process For Cmd.EXE": 1,
+   "CMSTP UAC Bypass via COM Object Access": 1,
+   "UAC Bypass via ICMLuaUtil": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_13_UACBypass_AppPath_Control.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Sdclt Child Processes": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_7_11_mcx2prov_uacbypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 9,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Cab File Extraction Via Wusa.EXE From Potentially Suspicious Paths": 2,
+   "Potential System DLL Sideloading From Non System Locations": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_7_11_migwiz.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Cab File Extraction Via Wusa.EXE From Potentially Suspicious Paths": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_7_11_sysprep_uacbypass.evtx",
+  "folder": "Privilege Escalation",
+  "events": 7,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "Cab File Extraction Via Wusa.EXE From Potentially Suspicious Paths": 2
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_1_7_elevate_uacbypass_sysprep.evtx",
+  "folder": "Privilege Escalation",
+  "events": 15,
+  "tactics": [
+   "discovery",
+   "execution"
+  ],
+  "alerts": {
+   "Local Accounts Discovery": 2,
+   "Group Membership Reconnaissance Via Whoami.EXE": 2,
+   "Non Interactive PowerShell Process Spawned": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_privesc_from_admin_to_system_handle_inheritance.evtx",
+  "folder": "Privilege Escalation",
+  "events": 3,
+  "tactics": [
+   "execution",
+   "privilege-escalation"
+  ],
+  "alerts": {
+   "Unusual Parent Process For Cmd.EXE": 1,
+   "Abused Debug Privilege by Arbitrary Parent Processes": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_privesc_psexec_dwell.evtx",
+  "folder": "Privilege Escalation",
+  "events": 12,
+  "tactics": [
+   "execution"
+  ],
+  "alerts": {
+   "PsExec Tool Execution From Suspicious Locations - PipeName": 2,
+   "PsExec Service Execution": 1,
+   "PsExec Service Child Process Execution as LOCAL SYSTEM": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/sysmon_uacbypass_CDSSync_schtask_hijack_byeintegrity5.evtx",
+  "folder": "Privilege Escalation",
+  "events": 8,
+  "tactics": [
+   "execution",
+   "persistence",
+   "privilege-escalation",
+   "stealth"
+  ],
+  "alerts": {
+   "Suspicious Binaries and Scripts in Public Folder": 1,
+   "Suspicious Environment Variable Has Been Registered": 1,
+   "Potential System DLL Sideloading From Non System Locations": 1,
+   "DLL Load By System Process From Suspicious Locations": 1,
+   "Unusual Parent Process For Cmd.EXE": 1
+  }
+ },
+ {
+  "name": "Privilege Escalation/win10_4703_SeDebugPrivilege_enabled.evtx",
+  "folder": "Privilege Escalation",
+  "events": 1,
+  "tactics": [],
+  "alerts": {}
+ }
+]

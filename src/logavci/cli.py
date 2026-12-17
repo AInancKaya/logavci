@@ -2,6 +2,7 @@
 
 import argparse
 import sys
+import warnings
 from collections.abc import Iterator
 from pathlib import Path
 
@@ -18,7 +19,8 @@ BUILT_IN = PACKAGED if PACKAGED.is_dir() else Path(__file__).parents[2] / "rules
 def main() -> int:
     ap = argparse.ArgumentParser(
         prog="logavci",
-        description="Looks for attacks in Windows event logs (JSON lines, .zip or .tar.gz).",
+        description="Looks for attacks in Windows event logs. Reads .evtx, JSON lines, .zip, "
+        ".tar.gz and folders.",
         epilog="Exit code: 0 nothing at the chosen level, 1 alerts found, 2 error.",
     )
     ap.add_argument("logs", nargs="+", type=Path)
@@ -28,6 +30,7 @@ def main() -> int:
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--html", type=Path, metavar="FILE", help="also write a report")
     args = ap.parse_args()
+    warnings.showwarning = lambda text, *_: print(f"Warning: {text}", file=sys.stderr)
 
     folders = args.rules if args.only_my_rules else [BUILT_IN, *args.rules]
     try:

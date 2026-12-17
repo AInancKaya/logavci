@@ -7,7 +7,7 @@ into incidents and explains them, with its accuracy measured on recordings of re
 
 | Part | Job |
 |---|---|
-| `events.py` | Reads JSON event logs (plain, `.zip`, `.tar.gz`) as a stream |
+| `events.py` | Reads `.evtx` and JSON event logs (plain, `.zip`, `.tar.gz`, folder) as a stream |
 | `sigma.py` | Parses Sigma rules: field modifiers, `and/or/not`, `1 of x*`, `all of them` |
 | `correlate.py` | Sigma correlation rules: `event_count`, `value_count`, `temporal`, `temporal_ordered` |
 | `incidents.py` | Groups alerts by host and time, orders them by ATT&CK tactic |
@@ -34,4 +34,18 @@ disk or executed, and text is escaped in HTML.
 
 ## Out of scope for the first version
 
-Live collection, blocking, EVTX binary parsing, other log sources than Windows.
+Live collection, blocking, other log sources than Windows.
+
+## Second evaluation: logs from somewhere else (written before it was run)
+
+- **Data:** the 278 `.evtx` files of [EVTX-ATTACK-SAMPLES](https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES),
+  commit `4ceed2f`. No rule of this project was written with them. Not stored here (GPL-3.0).
+- **Label:** the folder, which names an ATT&CK tactic. There is no technique label, so this is an easier
+  question than the first evaluation, and the two numbers must not be compared. Files in
+  `AutomatedTestingTools`, `Other` and the top folder name no tactic and are left out.
+- **Detected** means an alert from a rule tagged with the tactic of the folder. `defense-evasion` also accepts
+  its two successors in ATT&CK v19+, `stealth` and `defense-impairment`.
+- **Chance:** the same question asked with every other folder's tactic, as in the first evaluation.
+- **Known bias:** many public Sigma rules cite these very samples. The public number is therefore flattering;
+  the number for my own rules is not.
+- Run once for three rule sets: mine, public, both. Rules are not changed afterwards.

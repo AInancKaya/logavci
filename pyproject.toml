@@ -1,11 +1,14 @@
 [project]
 name = "logavci"
-version = "0.1.0"
+version = "0.2.0"
 description = "Runs Sigma detection rules over Windows event logs and joins the alerts into incidents"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
-dependencies = ["pyyaml>=6"]
+dependencies = [
+    "evtx>=0.8",
+    "pyyaml>=6",
+]
 
 [project.scripts]
 logavci = "logavci.cli:main"
