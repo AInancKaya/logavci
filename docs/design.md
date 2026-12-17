@@ -49,3 +49,4 @@ Live collection, blocking, other log sources than Windows.
 - **Known bias:** many public Sigma rules cite these very samples. The public number is therefore flattering;
   the number for my own rules is not.
 - Run once for three rule sets: mine, public, both. Rules are not changed afterwards.
+- The plan and the results were committed together, so the git history does not prove the order.
