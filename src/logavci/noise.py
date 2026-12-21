@@ -10,10 +10,10 @@ from concurrent.futures import ProcessPoolExecutor
 from functools import partial
 from pathlib import Path
 
+from logavci import events
 from logavci.correlate import Alert, load_correlations, scan
 from logavci.dataset import load_index
 from logavci.evaluate import _load, wilson
-from logavci.events import read_events
 from logavci.incidents import LEVELS, build_incidents
 from logavci.sigma import load_rules
 
@@ -56,9 +56,10 @@ def collect(folders: tuple[Path, ...], cache: Path, log: Path) -> tuple[int, lis
     stored = cache / f"{log.name}.pickle"
     if not stored.exists():
         rules, correlations = _load(folders)
+        events.MAX_BYTES = 4_000_000_000  # one known archive holds a log of more than 2 GB
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")
-            result = scan(read_events(log), rules, correlations)
+            result = scan(events.read_events(log), rules, correlations)
         used = ("Image", "SourceImage", "NewProcessName", "ParentImage", "ParentProcessName")
         rows = [
             (a.rule.id, a.time, a.host, {f: a.event[f] for f in used if a.event.get(f)}, a.count)
@@ -90,7 +91,7 @@ def main() -> None:
         log.name: [Alert(rules[i], time, host, event, n) for i, time, host, event, n in rows]
         for log, (_, rows) in zip(logs, found, strict=True)
     }
-    events = {log.name: count for log, (count, _) in zip(logs, found, strict=True)}
+    counts = {log.name: count for log, (count, _) in zip(logs, found, strict=True)}
 
     results = []
     for name, wanted in (
@@ -105,7 +106,7 @@ def main() -> None:
             for machine in (*TUNE, *MEASURE):
                 left = keep(way, chosen[f"{machine}.tgz"], normal)
                 row["machines"][machine] = {
-                    "events": events[f"{machine}.tgz"],
+                    "events": counts[f"{machine}.tgz"],
                     "alerts": len(left),
                     "rules": len({a.rule.id for a in left}),
                     "incidents": len(build_incidents(left)),

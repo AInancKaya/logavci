@@ -71,3 +71,12 @@ Live collection, blocking, other log sources than Windows.
 - **Known bias:** SigmaHQ tests its rules against these same archives and adds filters for what fires. Its noise is
   therefore flattered. My own rules were never run on them.
 - Run once for: mine, public, both. No rule is changed after the numbers are seen.
+
+### What happened (added after the run)
+
+- The first run stopped: one log of 2.4 GB exceeds the safety limit of the reader. The limit was raised for this measurement
+  only. No result had been printed before that change.
+- The expectation was half wrong. Exceptions carried over badly, as expected. Switching off lost one detection, not the most.
+- Incidents per machine turned out to be useless as a measure: normal alerts are never 30 minutes apart, so each machine
+  gives only 1 to 5 incidents whatever the tuning.
+- Without tuning, the detections (23, 60, 81) equal those of the first evaluation, which uses separate code.
