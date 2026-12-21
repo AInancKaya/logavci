@@ -1,0 +1,1318 @@
+[
+ {
+  "rules": "mine",
+  "tuning": "none",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   }
+  },
+  "detected": {
+   "dev": 20,
+   "test": 3
+  }
+ },
+ {
+  "rules": "mine",
+  "tuning": "high only",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   }
+  },
+  "detected": {
+   "dev": 13,
+   "test": 1
+  }
+ },
+ {
+  "rules": "mine",
+  "tuning": "switch off",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   }
+  },
+  "detected": {
+   "dev": 20,
+   "test": 3
+  }
+ },
+ {
+  "rules": "mine",
+  "tuning": "exceptions",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   }
+  },
+  "detected": {
+   "dev": 20,
+   "test": 3
+  }
+ },
+ {
+  "rules": "public",
+  "tuning": "none",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 317,
+    "rules": 26,
+    "incidents": 5,
+    "top": [
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      237
+     ],
+     [
+      "CredUI.DLL Loaded By Uncommon Process",
+      14
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      10
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      8
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      7
+     ]
+    ]
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 72,
+    "rules": 7,
+    "incidents": 4,
+    "top": [
+     [
+      "Modification of IE Registry Settings",
+      56
+     ],
+     [
+      "Windows Service Terminated With Error",
+      4
+     ],
+     [
+      "Suspicious Non PowerShell WSMAN COM Provider",
+      4
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      3
+     ],
+     [
+      "Disable Windows Defender Functionalities Via Registry Keys",
+      2
+     ]
+    ]
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 750,
+    "rules": 34,
+    "incidents": 4,
+    "top": [
+     [
+      "EVTX Created In Uncommon Location",
+      274
+     ],
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      235
+     ],
+     [
+      "Modification of IE Registry Settings",
+      60
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      40
+     ],
+     [
+      "Stop Windows Service Via Net.EXE",
+      22
+     ]
+    ]
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 3285,
+    "rules": 45,
+    "incidents": 4,
+    "top": [
+     [
+      "Potential Credential Dumping Activity Via LSASS",
+      2386
+     ],
+     [
+      "EVTX Created In Uncommon Location",
+      291
+     ],
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      186
+     ],
+     [
+      "Browser Execution In Headless Mode",
+      106
+     ],
+     [
+      "SCM Database Privileged Operation",
+      78
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 751,
+    "rules": 20,
+    "incidents": 4,
+    "top": [
+     [
+      "EVTX Created In Uncommon Location",
+      602
+     ],
+     [
+      "Modification of IE Registry Settings",
+      56
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      24
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 507,
+    "rules": 15,
+    "incidents": 3,
+    "top": [
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      443
+     ],
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      18
+     ],
+     [
+      "Non Interactive PowerShell Process Spawned",
+      11
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "PowerShell Script Run in AppData",
+      5
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 34,
+   "test": 26
+  }
+ },
+ {
+  "rules": "public",
+  "tuning": "high only",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 19,
+    "rules": 4,
+    "incidents": 1,
+    "top": [
+     [
+      "HackTool - SysmonEnte Execution",
+      10
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      7
+     ],
+     [
+      "Important Windows Eventlog Cleared",
+      1
+     ],
+     [
+      "Suspicious Volume Shadow Copy Vssapi.dll Load",
+      1
+     ]
+    ]
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 4,
+    "rules": 2,
+    "incidents": 2,
+    "top": [
+     [
+      "Disable Windows Defender Functionalities Via Registry Keys",
+      2
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      2
+     ]
+    ]
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 40,
+    "rules": 4,
+    "incidents": 2,
+    "top": [
+     [
+      "Suspicious Windows Service Tampering",
+      22
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      10
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      7
+     ],
+     [
+      "Suspicious Volume Shadow Copy Vssapi.dll Load",
+      1
+     ]
+    ]
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 57,
+    "rules": 7,
+    "incidents": 5,
+    "top": [
+     [
+      "Suspicious Windows Service Tampering",
+      22
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      18
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "Important Windows Eventlog Cleared",
+      3
+     ],
+     [
+      "Cred Dump Tools Dropped Files",
+      3
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 34,
+    "rules": 5,
+    "incidents": 5,
+    "top": [
+     [
+      "HackTool - SysmonEnte Execution",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ],
+     [
+      "Disable Windows Defender Functionalities Via Registry Keys",
+      4
+     ],
+     [
+      "Unusual File Deletion by Dns.exe",
+      2
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      2
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 13,
+    "rules": 2,
+    "incidents": 2,
+    "top": [
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      4
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 27,
+   "test": 19
+  }
+ },
+ {
+  "rules": "public",
+  "tuning": "switch off",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 2621,
+    "rules": 18,
+    "incidents": 3,
+    "top": [
+     [
+      "Potential Credential Dumping Activity Via LSASS",
+      2386
+     ],
+     [
+      "Browser Execution In Headless Mode",
+      106
+     ],
+     [
+      "SCM Database Privileged Operation",
+      78
+     ],
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 29,
+    "rules": 8,
+    "incidents": 3,
+    "top": [
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ],
+     [
+      "Suspicious WSMAN Provider Image Loads",
+      5
+     ],
+     [
+      "Windows Event Auditing Disabled",
+      4
+     ],
+     [
+      "Unusual File Deletion by Dns.exe",
+      2
+     ],
+     [
+      "Remote PowerShell Session Host Process (WinRM)",
+      2
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 39,
+    "rules": 7,
+    "incidents": 1,
+    "top": [
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      18
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "PowerShell Script Run in AppData",
+      5
+     ],
+     [
+      "Windows Event Auditing Disabled",
+      3
+     ],
+     [
+      "Explorer Process Tree Break",
+      2
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 33,
+   "test": 26
+  }
+ },
+ {
+  "rules": "public",
+  "tuning": "exceptions",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 2890,
+    "rules": 30,
+    "incidents": 3,
+    "top": [
+     [
+      "Potential Credential Dumping Activity Via LSASS",
+      2386
+     ],
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      186
+     ],
+     [
+      "Browser Execution In Headless Mode",
+      106
+     ],
+     [
+      "SCM Database Privileged Operation",
+      78
+     ],
+     [
+      "Potential Persistence Via Custom Protocol Handler",
+      22
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 704,
+    "rules": 12,
+    "incidents": 4,
+    "top": [
+     [
+      "EVTX Created In Uncommon Location",
+      602
+     ],
+     [
+      "Modification of IE Registry Settings",
+      56
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ],
+     [
+      "Suspicious WSMAN Provider Image Loads",
+      5
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 496,
+    "rules": 11,
+    "incidents": 1,
+    "top": [
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      443
+     ],
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      18
+     ],
+     [
+      "Non Interactive PowerShell Process Spawned",
+      11
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "PowerShell Script Run in AppData",
+      5
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 34,
+   "test": 26
+  }
+ },
+ {
+  "rules": "both",
+  "tuning": "none",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 317,
+    "rules": 26,
+    "incidents": 5,
+    "top": [
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      237
+     ],
+     [
+      "CredUI.DLL Loaded By Uncommon Process",
+      14
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      10
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      8
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      7
+     ]
+    ]
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 72,
+    "rules": 7,
+    "incidents": 4,
+    "top": [
+     [
+      "Modification of IE Registry Settings",
+      56
+     ],
+     [
+      "Windows Service Terminated With Error",
+      4
+     ],
+     [
+      "Suspicious Non PowerShell WSMAN COM Provider",
+      4
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      3
+     ],
+     [
+      "Disable Windows Defender Functionalities Via Registry Keys",
+      2
+     ]
+    ]
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 750,
+    "rules": 34,
+    "incidents": 4,
+    "top": [
+     [
+      "EVTX Created In Uncommon Location",
+      274
+     ],
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      235
+     ],
+     [
+      "Modification of IE Registry Settings",
+      60
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      40
+     ],
+     [
+      "Stop Windows Service Via Net.EXE",
+      22
+     ]
+    ]
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 3285,
+    "rules": 45,
+    "incidents": 4,
+    "top": [
+     [
+      "Potential Credential Dumping Activity Via LSASS",
+      2386
+     ],
+     [
+      "EVTX Created In Uncommon Location",
+      291
+     ],
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      186
+     ],
+     [
+      "Browser Execution In Headless Mode",
+      106
+     ],
+     [
+      "SCM Database Privileged Operation",
+      78
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 751,
+    "rules": 20,
+    "incidents": 4,
+    "top": [
+     [
+      "EVTX Created In Uncommon Location",
+      602
+     ],
+     [
+      "Modification of IE Registry Settings",
+      56
+     ],
+     [
+      "Potential Defense Evasion Via Raw Disk Access By Uncommon Tools",
+      24
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 507,
+    "rules": 15,
+    "incidents": 3,
+    "top": [
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      443
+     ],
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      18
+     ],
+     [
+      "Non Interactive PowerShell Process Spawned",
+      11
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "PowerShell Script Run in AppData",
+      5
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 52,
+   "test": 29
+  }
+ },
+ {
+  "rules": "both",
+  "tuning": "high only",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 19,
+    "rules": 4,
+    "incidents": 1,
+    "top": [
+     [
+      "HackTool - SysmonEnte Execution",
+      10
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      7
+     ],
+     [
+      "Important Windows Eventlog Cleared",
+      1
+     ],
+     [
+      "Suspicious Volume Shadow Copy Vssapi.dll Load",
+      1
+     ]
+    ]
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 4,
+    "rules": 2,
+    "incidents": 2,
+    "top": [
+     [
+      "Disable Windows Defender Functionalities Via Registry Keys",
+      2
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      2
+     ]
+    ]
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 40,
+    "rules": 4,
+    "incidents": 2,
+    "top": [
+     [
+      "Suspicious Windows Service Tampering",
+      22
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      10
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      7
+     ],
+     [
+      "Suspicious Volume Shadow Copy Vssapi.dll Load",
+      1
+     ]
+    ]
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 57,
+    "rules": 7,
+    "incidents": 5,
+    "top": [
+     [
+      "Suspicious Windows Service Tampering",
+      22
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      18
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "Important Windows Eventlog Cleared",
+      3
+     ],
+     [
+      "Cred Dump Tools Dropped Files",
+      3
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 34,
+    "rules": 5,
+    "incidents": 5,
+    "top": [
+     [
+      "HackTool - SysmonEnte Execution",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ],
+     [
+      "Disable Windows Defender Functionalities Via Registry Keys",
+      4
+     ],
+     [
+      "Unusual File Deletion by Dns.exe",
+      2
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      2
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 13,
+    "rules": 2,
+    "incidents": 2,
+    "top": [
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "RunMRU Registry Key Deletion - Registry",
+      4
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 38,
+   "test": 20
+  }
+ },
+ {
+  "rules": "both",
+  "tuning": "switch off",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 2621,
+    "rules": 18,
+    "incidents": 3,
+    "top": [
+     [
+      "Potential Credential Dumping Activity Via LSASS",
+      2386
+     ],
+     [
+      "Browser Execution In Headless Mode",
+      106
+     ],
+     [
+      "SCM Database Privileged Operation",
+      78
+     ],
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 29,
+    "rules": 8,
+    "incidents": 3,
+    "top": [
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ],
+     [
+      "Suspicious WSMAN Provider Image Loads",
+      5
+     ],
+     [
+      "Windows Event Auditing Disabled",
+      4
+     ],
+     [
+      "Unusual File Deletion by Dns.exe",
+      2
+     ],
+     [
+      "Remote PowerShell Session Host Process (WinRM)",
+      2
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 39,
+    "rules": 7,
+    "incidents": 1,
+    "top": [
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      18
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "PowerShell Script Run in AppData",
+      5
+     ],
+     [
+      "Windows Event Auditing Disabled",
+      3
+     ],
+     [
+      "Explorer Process Tree Break",
+      2
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 51,
+   "test": 29
+  }
+ },
+ {
+  "rules": "both",
+  "tuning": "exceptions",
+  "machines": {
+   "win10-client": {
+    "events": 784156,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win2022-evtx": {
+    "events": 242133,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client": {
+    "events": 1758102,
+    "alerts": 0,
+    "rules": 0,
+    "incidents": 0,
+    "top": []
+   },
+   "win11-client-2023": {
+    "events": 1794003,
+    "alerts": 2890,
+    "rules": 30,
+    "incidents": 3,
+    "top": [
+     [
+      "Potential Credential Dumping Activity Via LSASS",
+      2386
+     ],
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      186
+     ],
+     [
+      "Browser Execution In Headless Mode",
+      106
+     ],
+     [
+      "SCM Database Privileged Operation",
+      78
+     ],
+     [
+      "Potential Persistence Via Custom Protocol Handler",
+      22
+     ]
+    ]
+   },
+   "win2022-ad": {
+    "events": 451934,
+    "alerts": 704,
+    "rules": 12,
+    "incidents": 4,
+    "top": [
+     [
+      "EVTX Created In Uncommon Location",
+      602
+     ],
+     [
+      "Modification of IE Registry Settings",
+      56
+     ],
+     [
+      "HackTool - SysmonEnte Execution",
+      13
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      13
+     ],
+     [
+      "Suspicious WSMAN Provider Image Loads",
+      5
+     ]
+    ]
+   },
+   "win7-x86": {
+    "events": 130028,
+    "alerts": 496,
+    "rules": 11,
+    "incidents": 1,
+    "top": [
+     [
+      "Removal of Potential COM Hijacking Registry Keys",
+      443
+     ],
+     [
+      "Hidden Executable In NTFS Alternate Data Stream",
+      18
+     ],
+     [
+      "Non Interactive PowerShell Process Spawned",
+      11
+     ],
+     [
+      "Important Windows Event Auditing Disabled",
+      9
+     ],
+     [
+      "PowerShell Script Run in AppData",
+      5
+     ]
+    ]
+   }
+  },
+  "detected": {
+   "dev": 52,
+   "test": 29
+  }
+ }
+]

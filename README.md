@@ -76,6 +76,29 @@ these numbers cannot be compared with the first table. Run once, after the rules
 My rules did not carry over: they add 4 files to what the public rules find. The public rules are flattered here,
 because many of them were written with these very samples. Details and the plan: [docs/design.md](docs/design.md).
 
+### How many false alarms?
+
+Six [Windows machines with ordinary use and no attack](https://github.com/NextronSystems/evtx-baseline), 5.2 million events, so
+every alert is false. Three machines were used to learn what is normal, the other three only to measure. The last column is
+the price: how many of the 108 attack recordings above are still detected. Rule set: public and mine together.
+
+| Tuning, learned automatically | False alerts on 3 unseen machines | Attacks still detected |
+|---|---|---|
+| None | 4,543 | 81 |
+| Only level high and critical | 104 (-98%) | 58 |
+| Switch off the 42 rules that fired on normal machines | 2,689 (-41%) | **80** |
+| Exceptions per rule, program and parent program | 4,090 (-10%) | 81 |
+
+- **Exceptions did not carry over.** They silence the machines they were learned on completely and hardly help on the
+  next one. Learn them on the network where they will be used.
+- **Switching off was cheap**, which I did not expect: 42 of 2,354 rules, one lost detection.
+- **Looking only at high alerts is the quietest and the most expensive:** 23 attacks disappear.
+- One rule about LSASS access makes 2,386 of the 4,543 alerts, all on one machine. Without that machine, switching off
+  removes 95%, so the totals depend heavily on which machines are measured.
+- My 17 rules gave **no** false alert. All of them saw events of their kind there. They are narrow, which is also
+  why they find little that is new.
+- SigmaHQ tests its rules with these same archives, so real networks will be noisier.
+
 ### A trap on the way
 
 The first run gave the public rules 43% on `dev`. The cause was not the rules: ATT&CK had renumbered
@@ -94,8 +117,8 @@ new ones. Both are now translated with MITRE's own "revoked by" records.
 
 ## Limits
 
-- The recordings are short lab sessions. They say nothing about false alarms on a real company
-  network.
+- The attack recordings are short lab sessions, and the normal machines are test installations. A real company
+  network has more kinds of software and more false alarms.
 - Password spraying, password guessing and the discovery burst are covered by unit tests of the
   mechanism, but were not confirmed by a labelled recording here.
 - Some public rules may have been written with these same recordings in mind, which would flatter
@@ -116,6 +139,12 @@ uv run python -m logavci.evaluate rules data/sigma/rules/windows --out results/b
 git clone https://github.com/sbousseaden/EVTX-ATTACK-SAMPLES data/evtx-samples
 git -C data/evtx-samples checkout 4ceed2f4706daf601c212a8f91c113dd85349a2c
 uv run python -m logavci.external rules data/sigma/rules/windows --out results/evtx_both.json
+
+# normal machines: about 460 MB to download, 5 to 10 minutes, 3 GB of free memory
+for m in win10-client win11-client win11-client-2023 win2022-ad win2022-evtx win7-x86; do
+  gh release download v0.8.5 -R NextronSystems/evtx-baseline -p "$m.tgz" -D data/baseline
+done
+uv run python -m logavci.noise --out results/noise.json
 ```
 
 ## Türkçe özet
@@ -125,6 +154,9 @@ olaylara birleştirir ve saldırının hangi aşamaya geldiğini gösterir. Ger�
 kaydında ölçüldü. Kural yazarken hiç bakılmayan 46 kaydın 29'unda (%63) doğru tekniği buldu; yalnızca
 herkese açık kurallarla bu sayı 26'ydı. Fark küçük ve rastlantı sınırları içinde. Başkalarının 261 `.evtx` kaydında
 ise kendi kurallarım yalnızca %3 doğru taktik buldu; herkese açık kurallarla birlikte %48.
+
+Saldırı olmayan üç bilgisayarda 4.543 yanlış alarm çıktı. Normal bilgisayarlarda öten 42 kuralı kapatmak bunu %41 azalttı ve
+108 saldırıdan yalnızca birinin kaçmasına yol açtı. Yalnızca yüksek önemdeki alarmlara bakmak %98 azalttı, ama 23 saldırıyı kaçırdı.
 
 ## Credits
 
