@@ -50,3 +50,24 @@ Live collection, blocking, other log sources than Windows.
   the number for my own rules is not.
 - Run once for three rule sets: mine, public, both. Rules are not changed afterwards.
 - The plan and the results were committed together, so the git history does not prove the order.
+
+## Third evaluation: false alarms on normal computers (written before it was run)
+
+- **Data:** six archives of [evtx-baseline](https://github.com/NextronSystems/evtx-baseline) v0.8.5 (Apache-2.0): Windows machines
+  with software installation and ordinary use, no attack. **Every alert there is counted as false.** Not stored here.
+- **Split by machine, fixed now:** tuning uses `win10-client`, `win2022-evtx`, `win11-client`. The other three,
+  `win11-client-2023`, `win2022-ad`, `win7-x86`, are only used to measure. The Azure archive is left out for its size.
+- **Ways to tune, all automatic, all learned from the three tuning machines only:**
+  1. *none*
+  2. *high only*: drop alerts below level high
+  3. *switch off*: remove every rule that fired on a tuning machine
+  4. *exceptions*: keep the rules, drop an alert if the same rule fired on a tuning machine for the same program and
+     parent program (user names, numbers and identifiers in paths replaced)
+- **Result 1, noise:** alerts, rules that fire, and incidents per machine, on the three measuring machines.
+- **Result 2, price:** recordings of the first evaluation still detected (exact technique), of 108 and of the 46 in `test`.
+  The rules do not change, and the tuning never sees these recordings.
+- **Expected:** switching off is the quietest and loses the most detections; exceptions keep nearly all detections but carry
+  over badly to other machines.
+- **Known bias:** SigmaHQ tests its rules against these same archives and adds filters for what fires. Its noise is
+  therefore flattered. My own rules were never run on them.
+- Run once for: mine, public, both. No rule is changed after the numbers are seen.
